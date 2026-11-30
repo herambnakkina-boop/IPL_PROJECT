@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IPL Match Outcome Predictor | Win Probability Engine</title>
+  <meta name="description" content="Supervised machine-learning system for pre-match IPL outcome prediction, team strategy, and franchise analytics based on the official SRS v1.0.">
+  
+  <!-- Modern Typography (Outfit & Plus Jakarta Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-dark">
+  <!-- Dynamic Stadium Ambient Glow -->
+  <div class="stadium-glow left-glow" id="stadiumLeftGlow"></div>
+  <div class="stadium-glow right-glow" id="stadiumRightGlow"></div>
+  <div class="stadium-overlay"></div>
+
+  <!-- Header Navigation -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="brand-group">
+        <div class="brand-icon">🏏</div>
+        <div class="brand-text">
+          <div class="brand-title">IPL STRATEGY ENGINE</div>
+          <div class="brand-subtitle">Pre-Match Win Probability Predictor • SRS v1.0</div>
+        </div>
+      </div>
+
+      <nav class="nav-links">
+        <button class="nav-btn active" data-tab="arenaTab" id="navArenaBtn">⚔️ Duel Arena</button>
+        <button class="nav-btn" data-tab="analyticsTab" id="navAnalyticsBtn">📊 Franchise Analytics</button>
+        <button class="nav-btn" data-tab="explainTab" id="navExplainBtn">🧠 Strategy Factors</button>
+        <button class="nav-btn" data-tab="benchmarkTab" id="navBenchmarkBtn">🏆 SRS Model Benchmark</button>
+        <button class="nav-btn" data-tab="jerseysTab" id="navJerseysBtn">👕 Jersey Gallery</button>
+      </nav>
+
+      <div class="academic-badge">
+        <span class="uni-tag">GLA University</span>
+        <span class="author-tag">N. Heramb Surya Harshit</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main App Shell -->
+  <main class="main-content">
+    
+    <!-- Hero Banner with Franchise Accent Lines -->
+    <section class="hero-banner">
+      <div class="hero-content">
+        <div class="hero-tags">
+          <span class="pill-badge" id="seasonPill">IPL Season 18 (2025)</span>
+          <span class="pill-badge pill-glow">Supervised ML Binary Classifier</span>
+          <span class="pill-badge" id="metricPill">Primary Metric: Precision@1</span>
+        </div>
+        <h1 class="hero-heading">
+          Pre-Match IPL Outcome Predictor & Team Strategy Engine
+        </h1>
+        <p class="hero-subtext">
+          Decision-support system for IPL team analysts and captains. Evaluates team form, stadium pitch tendencies,
+          toss decisions, and historical head-to-head records with zero post-match data leakage.
+        </p>
+      </div>
+
+      <!-- Quick Franchise Color Dots Selector -->
+      <div class="quick-team-strip" id="quickTeamStrip">
+        <!-- Rendered by JS -->
+      </div>
+    </section>
+
+    <!-- TAB 1: DUEL ARENA & PREDICTION (MAIN VIEW) -->
+    <section class="tab-pane active" id="arenaTab">
+      
+      <!-- Top Match Configuration Panel -->
+      <div class="config-grid">
+        <div class="config-card">
+          <label for="team1Select" class="config-label">
+            <span class="label-dot" id="t1LabelDot"></span> Team 1 (Contender A)
+          </label>
+          <select id="team1Select" class="custom-select"></select>
+        </div>
+
+        <div class="config-card">
+          <label for="team2Select" class="config-label">
+            <span class="label-dot" id="t2LabelDot"></span> Team 2 (Contender B)
+          </label>
+          <select id="team2Select" class="custom-select"></select>
+        </div>
+
+        <div class="config-card">
+          <label for="venueSelect" class="config-label">🏟️ Stadium / Venue</label>
+          <select id="venueSelect" class="custom-select"></select>
+        </div>
+
+        <div class="config-card">
+          <label for="tossWinnerSelect" class="config-label">🪙 Toss Winner</label>
+          <select id="tossWinnerSelect" class="custom-select">
+            <option value="team1">Team 1</option>
+            <option value="team2">Team 2</option>
+          </select>
+        </div>
+
+        <div class="config-card">
+          <label for="tossDecisionSelect" class="config-label">Decision</label>
+          <select id="tossDecisionSelect" class="custom-select">
+            <option value="field">Field (Chase)</option>
+            <option value="bat">Bat First (Defend)</option>
+          </select>
+        </div>
+
+        <div class="config-card action-card">
+          <button id="runPredictBtn" class="primary-predict-btn">
+            <span class="btn-flare"></span>
+            <span>⚡ Run Outcome Engine</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Duel Arena Stage (Jersey vs Jersey) -->
+      <div class="duel-stage">
+        
+        <!-- Team 1 Jersey Card -->
+        <div class="team-jersey-card" id="t1Card">
+          <div class="card-glow" id="t1CardGlow"></div>
+          <div class="jersey-header">
+            <span class="team-badge-icon" id="t1Badge">🦁</span>
+            <div>
+              <div class="team-title" id="t1Name">Chennai Super Kings</div>
+              <div class="team-motto" id="t1Motto">"Whistle Podu"</div>
+            </div>
+          </div>
+
+          <div class="jersey-svg-container" id="t1JerseyBox">
+            <!-- 3D SVG Jersey injected here -->
+          </div>
+
+          <div class="team-meta-row">
+            <div class="meta-box">
+              <span class="meta-title">Captain</span>
+              <span class="meta-val" id="t1Captain">Ruturaj Gaikwad</span>
+            </div>
+            <div class="meta-box">
+              <span class="meta-title">Titles Won</span>
+              <span class="meta-val trophy-val" id="t1Titles">5 🏆</span>
+            </div>
+            <div class="meta-box">
+              <span class="meta-title">All-Time WR</span>
+              <span class="meta-val" id="t1AllTimeWr">58.4%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Center Win Probability Duel Centerpiece -->
+        <div class="duel-centerpiece">
+          <div class="clash-badge">VS</div>
+          
+          <div class="duel-match-title" id="duelMatchTitle">
+            Chennai Super Kings vs Mumbai Indians
+          </div>
+          <div class="duel-venue-tag" id="duelVenueTag">
+            📍 Wankhede Stadium, Mumbai
+          </div>
+
+          <!-- Animated Win Probability Gauge -->
+          <div class="probability-container">
+            <div class="prob-header">
+              <div class="team-prob-text t1-text" id="t1ProbDisplay">CSK 48.2%</div>
+              <div class="prob-meter-label">WIN PROBABILITY</div>
+              <div class="team-prob-text t2-text" id="t2ProbDisplay">51.8% MI</div>
+            </div>
+
+            <div class="prob-bar-track">
+              <div class="prob-bar-fill t1-bar" id="t1ProbBar" style="width: 48.2%;"></div>
+              <div class="prob-bar-fill t2-bar" id="t2ProbBar" style="width: 51.8%;"></div>
+            </div>
+          </div>
+
+          <!-- Celebratory Winner Spotlight Card -->
+          <div class="winner-spotlight-box" id="winnerBox">
+            <div class="spotlight-tag">🎯 PREDICTED WINNER • HIGHEST WIN PROBABILITY</div>
+            <div class="winner-team-name" id="winnerTeamName">Mumbai Indians</div>
+            <div class="winner-subdetail">
+              <span>Confidence:</span>
+              <strong id="winnerConfidenceVal">51.8%</strong>
+              <span class="tag-status" id="winnerTagStatus">Edge in Local Turf</span>
+            </div>
+          </div>
+
+          <!-- Toss Status Ribbon -->
+          <div class="toss-ribbon" id="tossRibbon">
+            🪙 Toss: <strong>Mumbai Indians</strong> won the toss and elected to <strong>FIELD</strong>
+          </div>
+        </div>
+
+        <!-- Team 2 Jersey Card -->
+        <div class="team-jersey-card" id="t2Card">
+          <div class="card-glow" id="t2CardGlow"></div>
+          <div class="jersey-header">
+            <span class="team-badge-icon" id="t2Badge">🌀</span>
+            <div>
+              <div class="team-title" id="t2Name">Mumbai Indians</div>
+              <div class="team-motto" id="t2Motto">"Duniya Hila Denge"</div>
+            </div>
+          </div>
+
+          <div class="jersey-svg-container" id="t2JerseyBox">
+            <!-- 3D SVG Jersey injected here -->
+          </div>
+
+          <div class="team-meta-row">
+            <div class="meta-box">
+              <span class="meta-title">Captain</span>
+              <span class="meta-val" id="t2Captain">Hardik Pandya</span>
+            </div>
+            <div class="meta-box">
+              <span class="meta-title">Titles Won</span>
+              <span class="meta-val trophy-val" id="t2Titles">5 🏆</span>
+            </div>
+            <div class="meta-box">
+              <span class="meta-title">All-Time WR</span>
+              <span class="meta-val" id="t2AllTimeWr">56.1%</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Supporting Pre-Match Insights Triad (SRS FR-4.3) -->
+      <div class="insights-grid">
+        
+        <!-- Card 1: Head to Head -->
+        <div class="insight-card">
+          <div class="insight-header">
+            <span class="icon">⚔️</span>
+            <h3>Head-to-Head Clash Matrix</h3>
+          </div>
+          <div class="stats-row">
+            <div class="stat-pill">
+              <span class="stat-lbl">Matches</span>
+              <span class="stat-num" id="h2hTotal">39</span>
+            </div>
+            <div class="stat-pill" id="h2hT1Box">
+              <span class="stat-lbl" id="h2hT1Lbl">CSK Wins</span>
+              <span class="stat-num" id="h2hT1Wins">18</span>
+            </div>
+            <div class="stat-pill" id="h2hT2Box">
+              <span class="stat-lbl" id="h2hT2Lbl">MI Wins</span>
+              <span class="stat-num" id="h2hT2Wins">21</span>
+            </div>
+          </div>
+          <p class="insight-desc" id="h2hSummary">
+            Mumbai Indians holds a historical edge over Chennai Super Kings in 39 encounters.
+          </p>
+        </div>
+
+        <!-- Card 2: Venue Intelligence -->
+        <div class="insight-card">
+          <div class="insight-header">
+            <span class="icon">🏟️</span>
+            <h3>Stadium Pitch Tendency</h3>
+          </div>
+          <div class="stats-row">
+            <div class="stat-pill">
+              <span class="stat-lbl">Bat 1st (Defend)</span>
+              <span class="stat-num text-cyan" id="venueBatFirstPct">46.5%</span>
+            </div>
+            <div class="stat-pill">
+              <span class="stat-lbl">Chasing Win %</span>
+              <span class="stat-num text-emerald" id="venueChasePct">53.5%</span>
+            </div>
+            <div class="stat-pill">
+              <span class="stat-lbl">Total Matches</span>
+              <span class="stat-num" id="venueTotalMatches">115</span>
+            </div>
+          </div>
+          <p class="insight-desc" id="venueSummary">
+            Teams batting second have won 53.5% of games at this venue due to evening dew factor.
+          </p>
+        </div>
+
+        <!-- Card 3: Toss Conversion Impact -->
+        <div class="insight-card">
+          <div class="insight-header">
+            <span class="icon">⚡</span>
+            <h3>Toss Strategy Factor</h3>
+          </div>
+          <div class="toss-factor-box">
+            <div class="toss-factor-highlight" id="tossFactorText">
+              Elected to Field • Statistically aligned with venue chasing bias.
+            </div>
+            <div class="toss-indicator-bar">
+              <div class="indicator-marker" id="tossMarker" style="left: 65%;"></div>
+            </div>
+            <div class="indicator-labels">
+              <span>Defending Favored</span>
+              <span>Neutral</span>
+              <span>Chasing Favored</span>
+            </div>
+          </div>
+          <p class="insight-desc" id="tossSummary">
+            Historically, toss winners opting to bowl first convert into match wins 58% of the time here.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- TAB 2: FRANCHISE & VENUE ANALYTICS (SRS Business Intelligence Component) -->
+    <section class="tab-pane" id="analyticsTab">
+      <div class="section-title-wrap">
+        <h2>📊 Franchise Intelligence & Stadium Performance Dashboard</h2>
+        <p>Comprehensive exploratory analysis of 1,169 matches across 18 IPL seasons (2008–2025).</p>
+      </div>
+
+      <div class="dashboard-grid">
+        <!-- Franchise Win Rates Chart -->
+        <div class="dash-card">
+          <div class="dash-header">
+            <h3>Franchise All-Time Win Percentages</h3>
+            <span class="dash-subtitle">18 Seasons Consolidated</span>
+          </div>
+          <div class="chart-container" id="franchiseWrChart">
+            <!-- Rendered by JS Canvas -->
+            <canvas id="teamsWrCanvas"></canvas>
+          </div>
+        </div>
+
+        <!-- Stadium Toss vs Match Outcome -->
+        <div class="dash-card">
+          <div class="dash-header">
+            <h3>Stadium Win Tendencies: Batting 1st vs Chasing</h3>
+            <span class="dash-subtitle">Top IPL Venues</span>
+          </div>
+          <div class="chart-container" id="venueTendencyChart">
+            <canvas id="venueCanvas"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Head-to-Head Explorer Table -->
+      <div class="dash-card full-width">
+        <div class="dash-header">
+          <h3>Franchise Head-to-Head Matrix Breakdown</h3>
+          <span class="dash-subtitle">Direct match records between all IPL teams</span>
+        </div>
+        <div class="table-responsive">
+          <table class="styled-table" id="h2hTable">
+            <thead>
+              <tr>
+                <th>Franchise A</th>
+                <th>Franchise B</th>
+                <th>Total Matches</th>
+                <th>Team A Wins</th>
+                <th>Team B Wins</th>
+                <th>Dominant Team</th>
+                <th>Win Ratio</th>
+              </tr>
+            </thead>
+            <tbody id="h2hTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: STRATEGY FACTORS & EXPLAINABILITY (SRS FR-4.4) -->
+    <section class="tab-pane" id="explainTab">
+      <div class="section-title-wrap">
+        <h2>🧠 Prediction Explainability & Decision Drivers</h2>
+        <p>Transparent feature attribution explaining which historical signals shaped the win probability estimate.</p>
+      </div>
+
+      <div class="explain-grid">
+        <!-- Factors List for current match -->
+        <div class="dash-card">
+          <div class="dash-header">
+            <h3>Match Deciding Factors for Selected Clash</h3>
+            <span class="dash-subtitle" id="explainMatchSubtitle">CSK vs MI</span>
+          </div>
+          <div class="factor-items-list" id="factorsList">
+            <!-- Dynamic factor items -->
+          </div>
+        </div>
+
+        <!-- Global Model Feature Importances -->
+        <div class="dash-card">
+          <div class="dash-header">
+            <h3>Global Model Feature Weights</h3>
+            <span class="dash-subtitle">Relative importance of pre-match signals</span>
+          </div>
+          <div class="feature-bars-list" id="featureBarsList">
+            <!-- Dynamic feature importance bars -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: MODEL BENCHMARK & SRS EVALUATION (SRS FR-2.2 - 2.6) -->
+    <section class="tab-pane" id="benchmarkTab">
+      <div class="section-title-wrap">
+        <h2>🏆 Academic Model Comparison & SRS Benchmark</h2>
+        <p>Verification against Level 0 and Level 1 Baselines using chronological test partition.</p>
+      </div>
+
+      <div class="dash-card full-width">
+        <div class="dash-header">
+          <h3>Model Evaluation Benchmark Table (SRS Section 4 & 5.2)</h3>
+          <span class="dash-subtitle">Evaluated on unseen chronological test matches</span>
+        </div>
+
+        <div class="table-responsive">
+          <table class="styled-table" id="benchmarkTable">
+            <thead>
+              <tr>
+                <th>Model Architecture</th>
+                <th>Category</th>
+                <th>Precision@1 (K=1)</th>
+                <th>Accuracy (%)</th>
+                <th>Improvement over Level 1</th>
+                <th>SRS Status</th>
+              </tr>
+            </thead>
+            <tbody id="benchmarkTableBody">
+              <!-- Rendered by JS -->
+            </tbody>
+          </table>
+        </div>
+
+        <div class="srs-notes-grid">
+          <div class="note-box">
+            <h4>🛡️ Data Leakage Immunity</h4>
+            <p>
+              In compliance with <strong>SRS Section 3.1</strong>, all post-match outcome fields (winner, scores, margins, POTM) are strictly excluded from prediction inputs.
+            </p>
+          </div>
+          <div class="note-box">
+            <h4>⏱️ Chronological Data Partition</h4>
+            <p>
+              Adheres to sports prediction integrity (SRS Section 8.2): matches are split chronologically (Seasons 1–14 train, 15–18 test).
+            </p>
+          </div>
+          <div class="note-box">
+            <h4>🎯 Precision@1 Metric Rationale</h4>
+            <p>
+              As per <strong>SRS Section 3</strong>: The system recommends a single winner (K=1); Precision@1 directly measures whether this selected recommendation wins.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: JERSEY GALLERY -->
+    <section class="tab-pane" id="jerseysTab">
+      <div class="section-title-wrap">
+        <h2>👕 Official IPL Franchise Jersey Collection</h2>
+        <p>Explore the vibrant colors, crests, and identity of all Indian Premier League franchises.</p>
+      </div>
+
+      <div class="jerseys-grid" id="jerseysGrid">
+        <!-- Rendered by JS -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="app-footer">
+    <div class="footer-container">
+      <div>
+        <strong>IPL Match Outcome Predictor: Win Probability Engine for Team Strategy</strong><br>
+        Software Requirement Specification (SRS v1.0) • Supervised Machine Learning Capstone
+      </div>
+      <div>
+        GLA University, Greater Noida • Department of CSE - Artificial Intelligence & Machine Learning<br>
+        Candidate: <strong>N. Heramb Surya Harshit</strong> (Roll No. 22515500063) • Supervisor: <strong>Palash Raghuwanshi</strong>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

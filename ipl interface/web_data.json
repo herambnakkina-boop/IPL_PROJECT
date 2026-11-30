@@ -1,0 +1,4229 @@
+{
+  "active_teams": [
+    "Chennai Super Kings",
+    "Mumbai Indians",
+    "Royal Challengers Bengaluru",
+    "Kolkata Knight Riders",
+    "Rajasthan Royals",
+    "Sunrisers Hyderabad",
+    "Delhi Capitals",
+    "Punjab Kings",
+    "Gujarat Titans",
+    "Lucknow Super Giants"
+  ],
+  "all_teams": [
+    "Chennai Super Kings",
+    "Deccan Chargers",
+    "Delhi Capitals",
+    "Gujarat Lions",
+    "Gujarat Titans",
+    "Kochi Tuskers Kerala",
+    "Kolkata Knight Riders",
+    "Lucknow Super Giants",
+    "Mumbai Indians",
+    "Pune Warriors",
+    "Punjab Kings",
+    "Rajasthan Royals",
+    "Rising Pune Supergiant",
+    "Royal Challengers Bengaluru",
+    "Sunrisers Hyderabad"
+  ],
+  "venues": [
+    "Arun Jaitley Stadium, Delhi",
+    "BRSABV Ekana Cricket Stadium, Lucknow",
+    "Barabati Stadium",
+    "Barsapara Cricket Stadium, Guwahati",
+    "Brabourne Stadium, Mumbai",
+    "Buffalo Park",
+    "De Beers Diamond Oval",
+    "Dr DY Patil Sports Academy, Mumbai",
+    "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",
+    "Dubai International Cricket Stadium, Dubai",
+    "Eden Gardens, Kolkata",
+    "Green Park",
+    "HPCA Stadium, Dharamsala",
+    "Holkar Cricket Stadium",
+    "JSCA International Stadium Complex",
+    "Kingsmead",
+    "M Chinnaswamy Stadium, Bengaluru",
+    "MA Chidambaram Stadium, Chepauk, Chennai",
+    "Maharaja Yadavindra Singh Stadium, Mullanpur",
+    "Maharashtra Cricket Association Stadium, Pune",
+    "Narendra Modi Stadium, Ahmedabad",
+    "Nehru Stadium",
+    "New Wanderers Stadium",
+    "Newlands",
+    "OUTsurance Oval",
+    "Punjab Cricket Association IS Bindra Stadium",
+    "Punjab Cricket Association IS Bindra Stadium, Mohali",
+    "Rajiv Gandhi International Stadium, Hyderabad",
+    "Saurashtra Cricket Association Stadium",
+    "Sawai Mansingh Stadium, Jaipur",
+    "Shaheed Veer Narayan Singh International Stadium",
+    "Sharjah Cricket Stadium, Sharjah",
+    "St George's Park",
+    "SuperSport Park",
+    "Vidarbha Cricket Association Stadium, Jamtha",
+    "Wankhede Stadium, Mumbai",
+    "Zayed Cricket Stadium, Abu Dhabi"
+  ],
+  "team_profiles": {
+    "Chennai Super Kings": {
+      "short_name": "CSK",
+      "primary_color": "#FDB913",
+      "secondary_color": "#005DA0",
+      "accent_color": "#FFD700",
+      "text_color": "#1A1A1A",
+      "jersey_gradient": "linear-gradient(135deg, #FFC107 0%, #FDB913 50%, #E69500 100%)",
+      "duel_glow": "rgba(253, 185, 19, 0.45)",
+      "badge": "\ud83e\udd81",
+      "motto": "Whistle Podu",
+      "titles": 5,
+      "title_years": "2010, 2011, 2018, 2021, 2023",
+      "home_ground": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "city": "Chennai",
+      "captain": "Ruturaj Gaikwad",
+      "iconic_player": "MS Dhoni",
+      "jersey_style": {
+        "base": "#FDB913",
+        "collar": "#005DA0",
+        "stripes": "#005DA0",
+        "accent": "#FFCC00",
+        "number_color": "#005DA0"
+      }
+    },
+    "Mumbai Indians": {
+      "short_name": "MI",
+      "primary_color": "#004BA0",
+      "secondary_color": "#D1AB3E",
+      "accent_color": "#002D62",
+      "text_color": "#FFFFFF",
+      "jersey_gradient": "linear-gradient(135deg, #0056B3 0%, #004BA0 50%, #002D62 100%)",
+      "duel_glow": "rgba(0, 75, 160, 0.45)",
+      "badge": "\ud83c\udf00",
+      "motto": "Duniya Hila Denge",
+      "titles": 5,
+      "title_years": "2013, 2015, 2017, 2019, 2020",
+      "home_ground": "Wankhede Stadium, Mumbai",
+      "city": "Mumbai",
+      "captain": "Hardik Pandya",
+      "iconic_player": "Rohit Sharma",
+      "jersey_style": {
+        "base": "#004BA0",
+        "collar": "#D1AB3E",
+        "stripes": "#D1AB3E",
+        "accent": "#FFFFFF",
+        "number_color": "#D1AB3E"
+      }
+    },
+    "Royal Challengers Bengaluru": {
+      "short_name": "RCB",
+      "primary_color": "#EC1C24",
+      "secondary_color": "#1B295B",
+      "accent_color": "#C6A664",
+      "text_color": "#FFFFFF",
+      "jersey_gradient": "linear-gradient(135deg, #EC1C24 0%, #B71219 50%, #1B295B 100%)",
+      "duel_glow": "rgba(236, 28, 36, 0.45)",
+      "badge": "\ud83d\udc51",
+      "motto": "Ee Sala Cup Namde",
+      "titles": 0,
+      "title_years": "Runners-up: 2009, 2011, 2016",
+      "home_ground": "M Chinnaswamy Stadium, Bengaluru",
+      "city": "Bengaluru",
+      "captain": "Faf du Plessis",
+      "iconic_player": "Virat Kohli",
+      "jersey_style": {
+        "base": "#EC1C24",
+        "collar": "#1B295B",
+        "stripes": "#C6A664",
+        "accent": "#1B295B",
+        "number_color": "#C6A664"
+      }
+    },
+    "Kolkata Knight Riders": {
+      "short_name": "KKR",
+      "primary_color": "#3A225D",
+      "secondary_color": "#E5B638",
+      "accent_color": "#1F0E3D",
+      "text_color": "#FFFFFF",
+      "jersey_gradient": "linear-gradient(135deg, #4F2E7D 0%, #3A225D 50%, #200E3D 100%)",
+      "duel_glow": "rgba(58, 34, 93, 0.55)",
+      "badge": "\u2694\ufe0f",
+      "motto": "Korbo Lorbo Jeetbo",
+      "titles": 3,
+      "title_years": "2012, 2014, 2024",
+      "home_ground": "Eden Gardens, Kolkata",
+      "city": "Kolkata",
+      "captain": "Shreyas Iyer",
+      "iconic_player": "Andre Russell",
+      "jersey_style": {
+        "base": "#3A225D",
+        "collar": "#E5B638",
+        "stripes": "#E5B638",
+        "accent": "#F3C13A",
+        "number_color": "#E5B638"
+      }
+    },
+    "Rajasthan Royals": {
+      "short_name": "RR",
+      "primary_color": "#EA1A85",
+      "secondary_color": "#004BA0",
+      "accent_color": "#FFD700",
+      "text_color": "#FFFFFF",
+      "jersey_gradient": "linear-gradient(135deg, #FF2E93 0%, #EA1A85 50%, #004BA0 100%)",
+      "duel_glow": "rgba(234, 26, 133, 0.45)",
+      "badge": "\ud83d\udee1\ufe0f",
+      "motto": "Halla Bol",
+      "titles": 1,
+      "title_years": "Inaugural Champions 2008",
+      "home_ground": "Sawai Mansingh Stadium, Jaipur",
+      "city": "Jaipur",
+      "captain": "Sanju Samson",
+      "iconic_player": "Jos Buttler",
+      "jersey_style": {
+        "base": "#EA1A85",
+        "collar": "#004BA0",
+        "stripes": "#004BA0",
+        "accent": "#FFD700",
+        "number_color": "#FFFFFF"
+      }
+    },
+    "Sunrisers Hyderabad": {
+      "short_name": "SRH",
+      "primary_color": "#F26522",
+      "secondary_color": "#121212",
+      "accent_color": "#FFB81C",
+      "text_color": "#FFFFFF",
+      "jersey_gradient": "linear-gradient(135deg, #FF6F00 0%, #F26522 50%, #1A1A1A 100%)",
+      "duel_glow": "rgba(242, 101, 34, 0.45)",
+      "badge": "\ud83e\udd85",
+      "motto": "Orange Army",
+      "titles": 1,
+      "title_years": "2016",
+      "home_ground": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+      "city": "Hyderabad",
+      "captain": "Pat Cummins",
+      "iconic_player": "Heinrich Klaasen",
+      "jersey_style": {
+        "base": "#F26522",
+        "collar": "#121212",
+        "stripes": "#121212",
+        "accent": "#FFB81C",
+        "number_color": "#121212"
+      }
+    },
+    "Delhi Capitals": {
+      "short_name": "DC",
+      "primary_color": "#004C97",
+      "secondary_color": "#EF3829",
+      "accent_color": "#D4AF37",
+      "text_color": "#FFFFFF",
+      "jersey_gradient": "linear-gradient(135deg, #0056B3 0%, #004C97 50%, #EF3829 100%)",
+      "duel_glow": "rgba(0, 76, 151, 0.45)",
+      "badge": "\ud83d\udc2f",
+      "motto": "Roar Macha",
+      "titles": 0,
+      "title_years": "Runners-up: 2020",
+      "home_ground": "Arun Jaitley Stadium, Delhi",
+      "city": "Delhi",
+      "captain": "Rishabh Pant",
+      "iconic_player": "Axar Patel",
+      "jersey_style": {
+        "base": "#004C97",
+        "collar": "#EF3829",
+        "stripes": "#EF3829",
+        "accent": "#FFFFFF",
+        "number_color": "#EF3829"
+      }
+    },
+    "Punjab Kings": {
+      "short_name": "PBKS",
+      "primary_color": "#DD1F2D",
+      "secondary_color": "#D2A758",
+      "accent_color": "#1C2530",
+      "text_color": "#FFFFFF",
+      "jersey_gradient": "linear-gradient(135deg, #EE2737 0%, #DD1F2D 50%, #8A0F18 100%)",
+      "duel_glow": "rgba(221, 31, 45, 0.45)",
+      "badge": "\ud83e\udd81",
+      "motto": "Sadda Punjab",
+      "titles": 0,
+      "title_years": "Runners-up: 2014",
+      "home_ground": "PCA Stadium, Mohali / Mullanpur",
+      "city": "Mohali / Chandigarh",
+      "captain": "Sam Curran",
+      "iconic_player": "Arshdeep Singh",
+      "jersey_style": {
+        "base": "#DD1F2D",
+        "collar": "#D2A758",
+        "stripes": "#D2A758",
+        "accent": "#FFFFFF",
+        "number_color": "#D2A758"
+      }
+    },
+    "Gujarat Titans": {
+      "short_name": "GT",
+      "primary_color": "#1B2133",
+      "secondary_color": "#C29F42",
+      "accent_color": "#4FC3F7",
+      "text_color": "#FFFFFF",
+      "jersey_gradient": "linear-gradient(135deg, #242C44 0%, #1B2133 50%, #0F1420 100%)",
+      "duel_glow": "rgba(79, 195, 247, 0.35)",
+      "badge": "\u26a1",
+      "motto": "Aava De",
+      "titles": 1,
+      "title_years": "Debut Champions 2022",
+      "home_ground": "Narendra Modi Stadium, Ahmedabad",
+      "city": "Ahmedabad",
+      "captain": "Shubman Gill",
+      "iconic_player": "Rashid Khan",
+      "jersey_style": {
+        "base": "#1B2133",
+        "collar": "#C29F42",
+        "stripes": "#4FC3F7",
+        "accent": "#C29F42",
+        "number_color": "#C29F42"
+      }
+    },
+    "Lucknow Super Giants": {
+      "short_name": "LSG",
+      "primary_color": "#00A3E0",
+      "secondary_color": "#F58220",
+      "accent_color": "#11235A",
+      "text_color": "#FFFFFF",
+      "jersey_gradient": "linear-gradient(135deg, #00B4D8 0%, #0077B6 50%, #11235A 100%)",
+      "duel_glow": "rgba(0, 163, 224, 0.45)",
+      "badge": "\ud83e\udd85",
+      "motto": "Ab Apni Baari Hai",
+      "titles": 0,
+      "title_years": "Playoffs: 2022, 2023",
+      "home_ground": "BRSABV Ekana Cricket Stadium, Lucknow",
+      "city": "Lucknow",
+      "captain": "KL Rahul",
+      "iconic_player": "Nicholas Pooran",
+      "jersey_style": {
+        "base": "#00A3E0",
+        "collar": "#F58220",
+        "stripes": "#F58220",
+        "accent": "#11235A",
+        "number_color": "#FFFFFF"
+      }
+    },
+    "Deccan Chargers": {
+      "short_name": "DC-L",
+      "primary_color": "#2E3A59",
+      "secondary_color": "#C0C0C0",
+      "accent_color": "#D4AF37",
+      "text_color": "#FFFFFF",
+      "jersey_gradient": "linear-gradient(135deg, #3A4A72 0%, #2E3A59 50%, #1A2133 100%)",
+      "duel_glow": "rgba(46, 58, 89, 0.45)",
+      "badge": "\ud83d\udc02",
+      "motto": "Play With Fire",
+      "titles": 1,
+      "title_years": "Champions 2009",
+      "home_ground": "Rajiv Gandhi International Stadium, Hyderabad",
+      "city": "Hyderabad",
+      "captain": "Adam Gilchrist",
+      "iconic_player": "Rohit Sharma",
+      "jersey_style": {
+        "base": "#2E3A59",
+        "collar": "#C0C0C0",
+        "stripes": "#C0C0C0",
+        "accent": "#FFFFFF",
+        "number_color": "#C0C0C0"
+      }
+    },
+    "Rising Pune Supergiant": {
+      "short_name": "RPS",
+      "primary_color": "#4A154B",
+      "secondary_color": "#E91E63",
+      "accent_color": "#F39C12",
+      "text_color": "#FFFFFF",
+      "jersey_gradient": "linear-gradient(135deg, #5B1A5C 0%, #4A154B 50%, #E91E63 100%)",
+      "duel_glow": "rgba(74, 21, 75, 0.45)",
+      "badge": "\ud83c\udf1f",
+      "motto": "Dum Laga Ke",
+      "titles": 0,
+      "title_years": "Finalist 2017",
+      "home_ground": "MCA Stadium, Pune",
+      "city": "Pune",
+      "captain": "Steve Smith",
+      "iconic_player": "MS Dhoni",
+      "jersey_style": {
+        "base": "#4A154B",
+        "collar": "#E91E63",
+        "stripes": "#F39C12",
+        "accent": "#FFFFFF",
+        "number_color": "#F39C12"
+      }
+    },
+    "Gujarat Lions": {
+      "short_name": "GL",
+      "primary_color": "#E65A1E",
+      "secondary_color": "#2A52BE",
+      "accent_color": "#FFC107",
+      "text_color": "#FFFFFF",
+      "jersey_gradient": "linear-gradient(135deg, #F06A30 0%, #E65A1E 50%, #2A52BE 100%)",
+      "duel_glow": "rgba(230, 90, 30, 0.45)",
+      "badge": "\ud83e\udd81",
+      "motto": "Game Maari Chhe",
+      "titles": 0,
+      "title_years": "Table Topper 2016",
+      "home_ground": "SCA Stadium, Rajkot",
+      "city": "Rajkot",
+      "captain": "Suresh Raina",
+      "iconic_player": "Brendon McCullum",
+      "jersey_style": {
+        "base": "#E65A1E",
+        "collar": "#2A52BE",
+        "stripes": "#2A52BE",
+        "accent": "#FFC107",
+        "number_color": "#FFFFFF"
+      }
+    },
+    "Pune Warriors": {
+      "short_name": "PWI",
+      "primary_color": "#2F3E46",
+      "secondary_color": "#357ABD",
+      "accent_color": "#52B788",
+      "text_color": "#FFFFFF",
+      "jersey_gradient": "linear-gradient(135deg, #354F52 0%, #2F3E46 50%, #357ABD 100%)",
+      "duel_glow": "rgba(47, 62, 70, 0.45)",
+      "badge": "\u2694\ufe0f",
+      "motto": "Warriors of Pune",
+      "titles": 0,
+      "title_years": "2011-2013",
+      "home_ground": "Subrata Roy Sahara Stadium, Pune",
+      "city": "Pune",
+      "captain": "Sourav Ganguly",
+      "iconic_player": "Yuvraj Singh",
+      "jersey_style": {
+        "base": "#2F3E46",
+        "collar": "#357ABD",
+        "stripes": "#52B788",
+        "accent": "#FFFFFF",
+        "number_color": "#FFFFFF"
+      }
+    },
+    "Kochi Tuskers Kerala": {
+      "short_name": "KTK",
+      "primary_color": "#5E2750",
+      "secondary_color": "#F58220",
+      "accent_color": "#FFD700",
+      "text_color": "#FFFFFF",
+      "jersey_gradient": "linear-gradient(135deg, #743063 0%, #5E2750 50%, #F58220 100%)",
+      "duel_glow": "rgba(94, 39, 80, 0.45)",
+      "badge": "\ud83d\udc18",
+      "motto": "Tuskers Roar",
+      "titles": 0,
+      "title_years": "2011",
+      "home_ground": "Nehru Stadium, Kochi",
+      "city": "Kochi",
+      "captain": "Mahela Jayawardene",
+      "iconic_player": "Ravindra Jadeja",
+      "jersey_style": {
+        "base": "#5E2750",
+        "collar": "#F58220",
+        "stripes": "#FFD700",
+        "accent": "#FFFFFF",
+        "number_color": "#FFFFFF"
+      }
+    }
+  },
+  "team_stats": {
+    "Chennai Super Kings": {
+      "total_matches": 250,
+      "wins": 142,
+      "win_pct": 56.8,
+      "profile": {
+        "short_name": "CSK",
+        "primary_color": "#FDB913",
+        "secondary_color": "#005DA0",
+        "accent_color": "#FFD700",
+        "text_color": "#1A1A1A",
+        "jersey_gradient": "linear-gradient(135deg, #FFC107 0%, #FDB913 50%, #E69500 100%)",
+        "duel_glow": "rgba(253, 185, 19, 0.45)",
+        "badge": "\ud83e\udd81",
+        "motto": "Whistle Podu",
+        "titles": 5,
+        "title_years": "2010, 2011, 2018, 2021, 2023",
+        "home_ground": "MA Chidambaram Stadium, Chepauk, Chennai",
+        "city": "Chennai",
+        "captain": "Ruturaj Gaikwad",
+        "iconic_player": "MS Dhoni",
+        "jersey_style": {
+          "base": "#FDB913",
+          "collar": "#005DA0",
+          "stripes": "#005DA0",
+          "accent": "#FFCC00",
+          "number_color": "#005DA0"
+        }
+      }
+    },
+    "Deccan Chargers": {
+      "total_matches": 75,
+      "wins": 29,
+      "win_pct": 38.7,
+      "profile": {
+        "short_name": "DC-L",
+        "primary_color": "#2E3A59",
+        "secondary_color": "#C0C0C0",
+        "accent_color": "#D4AF37",
+        "text_color": "#FFFFFF",
+        "jersey_gradient": "linear-gradient(135deg, #3A4A72 0%, #2E3A59 50%, #1A2133 100%)",
+        "duel_glow": "rgba(46, 58, 89, 0.45)",
+        "badge": "\ud83d\udc02",
+        "motto": "Play With Fire",
+        "titles": 1,
+        "title_years": "Champions 2009",
+        "home_ground": "Rajiv Gandhi International Stadium, Hyderabad",
+        "city": "Hyderabad",
+        "captain": "Adam Gilchrist",
+        "iconic_player": "Rohit Sharma",
+        "jersey_style": {
+          "base": "#2E3A59",
+          "collar": "#C0C0C0",
+          "stripes": "#C0C0C0",
+          "accent": "#FFFFFF",
+          "number_color": "#C0C0C0"
+        }
+      }
+    },
+    "Delhi Capitals": {
+      "total_matches": 258,
+      "wins": 118,
+      "win_pct": 45.7,
+      "profile": {
+        "short_name": "DC",
+        "primary_color": "#004C97",
+        "secondary_color": "#EF3829",
+        "accent_color": "#D4AF37",
+        "text_color": "#FFFFFF",
+        "jersey_gradient": "linear-gradient(135deg, #0056B3 0%, #004C97 50%, #EF3829 100%)",
+        "duel_glow": "rgba(0, 76, 151, 0.45)",
+        "badge": "\ud83d\udc2f",
+        "motto": "Roar Macha",
+        "titles": 0,
+        "title_years": "Runners-up: 2020",
+        "home_ground": "Arun Jaitley Stadium, Delhi",
+        "city": "Delhi",
+        "captain": "Rishabh Pant",
+        "iconic_player": "Axar Patel",
+        "jersey_style": {
+          "base": "#004C97",
+          "collar": "#EF3829",
+          "stripes": "#EF3829",
+          "accent": "#FFFFFF",
+          "number_color": "#EF3829"
+        }
+      }
+    },
+    "Gujarat Lions": {
+      "total_matches": 29,
+      "wins": 13,
+      "win_pct": 44.8,
+      "profile": {
+        "short_name": "GL",
+        "primary_color": "#E65A1E",
+        "secondary_color": "#2A52BE",
+        "accent_color": "#FFC107",
+        "text_color": "#FFFFFF",
+        "jersey_gradient": "linear-gradient(135deg, #F06A30 0%, #E65A1E 50%, #2A52BE 100%)",
+        "duel_glow": "rgba(230, 90, 30, 0.45)",
+        "badge": "\ud83e\udd81",
+        "motto": "Game Maari Chhe",
+        "titles": 0,
+        "title_years": "Table Topper 2016",
+        "home_ground": "SCA Stadium, Rajkot",
+        "city": "Rajkot",
+        "captain": "Suresh Raina",
+        "iconic_player": "Brendon McCullum",
+        "jersey_style": {
+          "base": "#E65A1E",
+          "collar": "#2A52BE",
+          "stripes": "#2A52BE",
+          "accent": "#FFC107",
+          "number_color": "#FFFFFF"
+        }
+      }
+    },
+    "Gujarat Titans": {
+      "total_matches": 60,
+      "wins": 37,
+      "win_pct": 61.7,
+      "profile": {
+        "short_name": "GT",
+        "primary_color": "#1B2133",
+        "secondary_color": "#C29F42",
+        "accent_color": "#4FC3F7",
+        "text_color": "#FFFFFF",
+        "jersey_gradient": "linear-gradient(135deg, #242C44 0%, #1B2133 50%, #0F1420 100%)",
+        "duel_glow": "rgba(79, 195, 247, 0.35)",
+        "badge": "\u26a1",
+        "motto": "Aava De",
+        "titles": 1,
+        "title_years": "Debut Champions 2022",
+        "home_ground": "Narendra Modi Stadium, Ahmedabad",
+        "city": "Ahmedabad",
+        "captain": "Shubman Gill",
+        "iconic_player": "Rashid Khan",
+        "jersey_style": {
+          "base": "#1B2133",
+          "collar": "#C29F42",
+          "stripes": "#4FC3F7",
+          "accent": "#C29F42",
+          "number_color": "#C29F42"
+        }
+      }
+    },
+    "Kochi Tuskers Kerala": {
+      "total_matches": 14,
+      "wins": 6,
+      "win_pct": 42.9,
+      "profile": {
+        "short_name": "KTK",
+        "primary_color": "#5E2750",
+        "secondary_color": "#F58220",
+        "accent_color": "#FFD700",
+        "text_color": "#FFFFFF",
+        "jersey_gradient": "linear-gradient(135deg, #743063 0%, #5E2750 50%, #F58220 100%)",
+        "duel_glow": "rgba(94, 39, 80, 0.45)",
+        "badge": "\ud83d\udc18",
+        "motto": "Tuskers Roar",
+        "titles": 0,
+        "title_years": "2011",
+        "home_ground": "Nehru Stadium, Kochi",
+        "city": "Kochi",
+        "captain": "Mahela Jayawardene",
+        "iconic_player": "Ravindra Jadeja",
+        "jersey_style": {
+          "base": "#5E2750",
+          "collar": "#F58220",
+          "stripes": "#FFD700",
+          "accent": "#FFFFFF",
+          "number_color": "#FFFFFF"
+        }
+      }
+    },
+    "Kolkata Knight Riders": {
+      "total_matches": 259,
+      "wins": 135,
+      "win_pct": 52.1,
+      "profile": {
+        "short_name": "KKR",
+        "primary_color": "#3A225D",
+        "secondary_color": "#E5B638",
+        "accent_color": "#1F0E3D",
+        "text_color": "#FFFFFF",
+        "jersey_gradient": "linear-gradient(135deg, #4F2E7D 0%, #3A225D 50%, #200E3D 100%)",
+        "duel_glow": "rgba(58, 34, 93, 0.55)",
+        "badge": "\u2694\ufe0f",
+        "motto": "Korbo Lorbo Jeetbo",
+        "titles": 3,
+        "title_years": "2012, 2014, 2024",
+        "home_ground": "Eden Gardens, Kolkata",
+        "city": "Kolkata",
+        "captain": "Shreyas Iyer",
+        "iconic_player": "Andre Russell",
+        "jersey_style": {
+          "base": "#3A225D",
+          "collar": "#E5B638",
+          "stripes": "#E5B638",
+          "accent": "#F3C13A",
+          "number_color": "#E5B638"
+        }
+      }
+    },
+    "Lucknow Super Giants": {
+      "total_matches": 57,
+      "wins": 30,
+      "win_pct": 52.6,
+      "profile": {
+        "short_name": "LSG",
+        "primary_color": "#00A3E0",
+        "secondary_color": "#F58220",
+        "accent_color": "#11235A",
+        "text_color": "#FFFFFF",
+        "jersey_gradient": "linear-gradient(135deg, #00B4D8 0%, #0077B6 50%, #11235A 100%)",
+        "duel_glow": "rgba(0, 163, 224, 0.45)",
+        "badge": "\ud83e\udd85",
+        "motto": "Ab Apni Baari Hai",
+        "titles": 0,
+        "title_years": "Playoffs: 2022, 2023",
+        "home_ground": "BRSABV Ekana Cricket Stadium, Lucknow",
+        "city": "Lucknow",
+        "captain": "KL Rahul",
+        "iconic_player": "Nicholas Pooran",
+        "jersey_style": {
+          "base": "#00A3E0",
+          "collar": "#F58220",
+          "stripes": "#F58220",
+          "accent": "#11235A",
+          "number_color": "#FFFFFF"
+        }
+      }
+    },
+    "Mumbai Indians": {
+      "total_matches": 273,
+      "wins": 151,
+      "win_pct": 55.3,
+      "profile": {
+        "short_name": "MI",
+        "primary_color": "#004BA0",
+        "secondary_color": "#D1AB3E",
+        "accent_color": "#002D62",
+        "text_color": "#FFFFFF",
+        "jersey_gradient": "linear-gradient(135deg, #0056B3 0%, #004BA0 50%, #002D62 100%)",
+        "duel_glow": "rgba(0, 75, 160, 0.45)",
+        "badge": "\ud83c\udf00",
+        "motto": "Duniya Hila Denge",
+        "titles": 5,
+        "title_years": "2013, 2015, 2017, 2019, 2020",
+        "home_ground": "Wankhede Stadium, Mumbai",
+        "city": "Mumbai",
+        "captain": "Hardik Pandya",
+        "iconic_player": "Rohit Sharma",
+        "jersey_style": {
+          "base": "#004BA0",
+          "collar": "#D1AB3E",
+          "stripes": "#D1AB3E",
+          "accent": "#FFFFFF",
+          "number_color": "#D1AB3E"
+        }
+      }
+    },
+    "Pune Warriors": {
+      "total_matches": 45,
+      "wins": 12,
+      "win_pct": 26.7,
+      "profile": {
+        "short_name": "PWI",
+        "primary_color": "#2F3E46",
+        "secondary_color": "#357ABD",
+        "accent_color": "#52B788",
+        "text_color": "#FFFFFF",
+        "jersey_gradient": "linear-gradient(135deg, #354F52 0%, #2F3E46 50%, #357ABD 100%)",
+        "duel_glow": "rgba(47, 62, 70, 0.45)",
+        "badge": "\u2694\ufe0f",
+        "motto": "Warriors of Pune",
+        "titles": 0,
+        "title_years": "2011-2013",
+        "home_ground": "Subrata Roy Sahara Stadium, Pune",
+        "city": "Pune",
+        "captain": "Sourav Ganguly",
+        "iconic_player": "Yuvraj Singh",
+        "jersey_style": {
+          "base": "#2F3E46",
+          "collar": "#357ABD",
+          "stripes": "#52B788",
+          "accent": "#FFFFFF",
+          "number_color": "#FFFFFF"
+        }
+      }
+    },
+    "Punjab Kings": {
+      "total_matches": 258,
+      "wins": 119,
+      "win_pct": 46.1,
+      "profile": {
+        "short_name": "PBKS",
+        "primary_color": "#DD1F2D",
+        "secondary_color": "#D2A758",
+        "accent_color": "#1C2530",
+        "text_color": "#FFFFFF",
+        "jersey_gradient": "linear-gradient(135deg, #EE2737 0%, #DD1F2D 50%, #8A0F18 100%)",
+        "duel_glow": "rgba(221, 31, 45, 0.45)",
+        "badge": "\ud83e\udd81",
+        "motto": "Sadda Punjab",
+        "titles": 0,
+        "title_years": "Runners-up: 2014",
+        "home_ground": "PCA Stadium, Mohali / Mullanpur",
+        "city": "Mohali / Chandigarh",
+        "captain": "Sam Curran",
+        "iconic_player": "Arshdeep Singh",
+        "jersey_style": {
+          "base": "#DD1F2D",
+          "collar": "#D2A758",
+          "stripes": "#D2A758",
+          "accent": "#FFFFFF",
+          "number_color": "#D2A758"
+        }
+      }
+    },
+    "Rajasthan Royals": {
+      "total_matches": 229,
+      "wins": 114,
+      "win_pct": 49.8,
+      "profile": {
+        "short_name": "RR",
+        "primary_color": "#EA1A85",
+        "secondary_color": "#004BA0",
+        "accent_color": "#FFD700",
+        "text_color": "#FFFFFF",
+        "jersey_gradient": "linear-gradient(135deg, #FF2E93 0%, #EA1A85 50%, #004BA0 100%)",
+        "duel_glow": "rgba(234, 26, 133, 0.45)",
+        "badge": "\ud83d\udee1\ufe0f",
+        "motto": "Halla Bol",
+        "titles": 1,
+        "title_years": "Inaugural Champions 2008",
+        "home_ground": "Sawai Mansingh Stadium, Jaipur",
+        "city": "Jaipur",
+        "captain": "Sanju Samson",
+        "iconic_player": "Jos Buttler",
+        "jersey_style": {
+          "base": "#EA1A85",
+          "collar": "#004BA0",
+          "stripes": "#004BA0",
+          "accent": "#FFD700",
+          "number_color": "#FFFFFF"
+        }
+      }
+    },
+    "Rising Pune Supergiant": {
+      "total_matches": 30,
+      "wins": 15,
+      "win_pct": 50.0,
+      "profile": {
+        "short_name": "RPS",
+        "primary_color": "#4A154B",
+        "secondary_color": "#E91E63",
+        "accent_color": "#F39C12",
+        "text_color": "#FFFFFF",
+        "jersey_gradient": "linear-gradient(135deg, #5B1A5C 0%, #4A154B 50%, #E91E63 100%)",
+        "duel_glow": "rgba(74, 21, 75, 0.45)",
+        "badge": "\ud83c\udf1f",
+        "motto": "Dum Laga Ke",
+        "titles": 0,
+        "title_years": "Finalist 2017",
+        "home_ground": "MCA Stadium, Pune",
+        "city": "Pune",
+        "captain": "Steve Smith",
+        "iconic_player": "MS Dhoni",
+        "jersey_style": {
+          "base": "#4A154B",
+          "collar": "#E91E63",
+          "stripes": "#F39C12",
+          "accent": "#FFFFFF",
+          "number_color": "#F39C12"
+        }
+      }
+    },
+    "Royal Challengers Bengaluru": {
+      "total_matches": 264,
+      "wins": 132,
+      "win_pct": 50.0,
+      "profile": {
+        "short_name": "RCB",
+        "primary_color": "#EC1C24",
+        "secondary_color": "#1B295B",
+        "accent_color": "#C6A664",
+        "text_color": "#FFFFFF",
+        "jersey_gradient": "linear-gradient(135deg, #EC1C24 0%, #B71219 50%, #1B295B 100%)",
+        "duel_glow": "rgba(236, 28, 36, 0.45)",
+        "badge": "\ud83d\udc51",
+        "motto": "Ee Sala Cup Namde",
+        "titles": 0,
+        "title_years": "Runners-up: 2009, 2011, 2016",
+        "home_ground": "M Chinnaswamy Stadium, Bengaluru",
+        "city": "Bengaluru",
+        "captain": "Faf du Plessis",
+        "iconic_player": "Virat Kohli",
+        "jersey_style": {
+          "base": "#EC1C24",
+          "collar": "#1B295B",
+          "stripes": "#C6A664",
+          "accent": "#1B295B",
+          "number_color": "#C6A664"
+        }
+      }
+    },
+    "Sunrisers Hyderabad": {
+      "total_matches": 191,
+      "wins": 93,
+      "win_pct": 48.7,
+      "profile": {
+        "short_name": "SRH",
+        "primary_color": "#F26522",
+        "secondary_color": "#121212",
+        "accent_color": "#FFB81C",
+        "text_color": "#FFFFFF",
+        "jersey_gradient": "linear-gradient(135deg, #FF6F00 0%, #F26522 50%, #1A1A1A 100%)",
+        "duel_glow": "rgba(242, 101, 34, 0.45)",
+        "badge": "\ud83e\udd85",
+        "motto": "Orange Army",
+        "titles": 1,
+        "title_years": "2016",
+        "home_ground": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+        "city": "Hyderabad",
+        "captain": "Pat Cummins",
+        "iconic_player": "Heinrich Klaasen",
+        "jersey_style": {
+          "base": "#F26522",
+          "collar": "#121212",
+          "stripes": "#121212",
+          "accent": "#FFB81C",
+          "number_color": "#121212"
+        }
+      }
+    }
+  },
+  "h2h_matrix": {
+    "Chennai Super Kings": {
+      "Deccan Chargers": {
+        "total": 10,
+        "t1_wins": 6,
+        "t2_wins": 4,
+        "t1_win_pct": 60.0
+      },
+      "Delhi Capitals": {
+        "total": 31,
+        "t1_wins": 19,
+        "t2_wins": 12,
+        "t1_win_pct": 61.3
+      },
+      "Gujarat Lions": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Gujarat Titans": {
+        "total": 8,
+        "t1_wins": 4,
+        "t2_wins": 4,
+        "t1_win_pct": 50.0
+      },
+      "Kochi Tuskers Kerala": {
+        "total": 2,
+        "t1_wins": 1,
+        "t2_wins": 1,
+        "t1_win_pct": 50.0
+      },
+      "Kolkata Knight Riders": {
+        "total": 31,
+        "t1_wins": 20,
+        "t2_wins": 11,
+        "t1_win_pct": 64.5
+      },
+      "Lucknow Super Giants": {
+        "total": 5,
+        "t1_wins": 2,
+        "t2_wins": 3,
+        "t1_win_pct": 40.0
+      },
+      "Mumbai Indians": {
+        "total": 39,
+        "t1_wins": 18,
+        "t2_wins": 21,
+        "t1_win_pct": 46.2
+      },
+      "Pune Warriors": {
+        "total": 6,
+        "t1_wins": 4,
+        "t2_wins": 2,
+        "t1_win_pct": 66.7
+      },
+      "Punjab Kings": {
+        "total": 31,
+        "t1_wins": 16,
+        "t2_wins": 15,
+        "t1_win_pct": 51.6
+      },
+      "Rajasthan Royals": {
+        "total": 31,
+        "t1_wins": 16,
+        "t2_wins": 15,
+        "t1_win_pct": 51.6
+      },
+      "Rising Pune Supergiant": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Royal Challengers Bengaluru": {
+        "total": 34,
+        "t1_wins": 21,
+        "t2_wins": 13,
+        "t1_win_pct": 61.8
+      },
+      "Sunrisers Hyderabad": {
+        "total": 22,
+        "t1_wins": 15,
+        "t2_wins": 7,
+        "t1_win_pct": 68.2
+      }
+    },
+    "Deccan Chargers": {
+      "Chennai Super Kings": {
+        "total": 10,
+        "t1_wins": 4,
+        "t2_wins": 6,
+        "t1_win_pct": 40.0
+      },
+      "Delhi Capitals": {
+        "total": 11,
+        "t1_wins": 4,
+        "t2_wins": 7,
+        "t1_win_pct": 36.4
+      },
+      "Gujarat Lions": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Gujarat Titans": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Kochi Tuskers Kerala": {
+        "total": 1,
+        "t1_wins": 1,
+        "t2_wins": 0,
+        "t1_win_pct": 100.0
+      },
+      "Kolkata Knight Riders": {
+        "total": 9,
+        "t1_wins": 2,
+        "t2_wins": 7,
+        "t1_win_pct": 22.2
+      },
+      "Lucknow Super Giants": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Mumbai Indians": {
+        "total": 10,
+        "t1_wins": 4,
+        "t2_wins": 6,
+        "t1_win_pct": 40.0
+      },
+      "Pune Warriors": {
+        "total": 4,
+        "t1_wins": 3,
+        "t2_wins": 1,
+        "t1_win_pct": 75.0
+      },
+      "Punjab Kings": {
+        "total": 10,
+        "t1_wins": 3,
+        "t2_wins": 7,
+        "t1_win_pct": 30.0
+      },
+      "Rajasthan Royals": {
+        "total": 9,
+        "t1_wins": 2,
+        "t2_wins": 7,
+        "t1_win_pct": 22.2
+      },
+      "Rising Pune Supergiant": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Royal Challengers Bengaluru": {
+        "total": 11,
+        "t1_wins": 6,
+        "t2_wins": 5,
+        "t1_win_pct": 54.5
+      },
+      "Sunrisers Hyderabad": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      }
+    },
+    "Delhi Capitals": {
+      "Chennai Super Kings": {
+        "total": 31,
+        "t1_wins": 12,
+        "t2_wins": 19,
+        "t1_win_pct": 38.7
+      },
+      "Deccan Chargers": {
+        "total": 11,
+        "t1_wins": 7,
+        "t2_wins": 4,
+        "t1_win_pct": 63.6
+      },
+      "Gujarat Lions": {
+        "total": 4,
+        "t1_wins": 3,
+        "t2_wins": 1,
+        "t1_win_pct": 75.0
+      },
+      "Gujarat Titans": {
+        "total": 7,
+        "t1_wins": 3,
+        "t2_wins": 4,
+        "t1_win_pct": 42.9
+      },
+      "Kochi Tuskers Kerala": {
+        "total": 2,
+        "t1_wins": 1,
+        "t2_wins": 1,
+        "t1_win_pct": 50.0
+      },
+      "Kolkata Knight Riders": {
+        "total": 33,
+        "t1_wins": 14,
+        "t2_wins": 19,
+        "t1_win_pct": 42.4
+      },
+      "Lucknow Super Giants": {
+        "total": 7,
+        "t1_wins": 4,
+        "t2_wins": 3,
+        "t1_win_pct": 57.1
+      },
+      "Mumbai Indians": {
+        "total": 37,
+        "t1_wins": 16,
+        "t2_wins": 21,
+        "t1_win_pct": 43.2
+      },
+      "Pune Warriors": {
+        "total": 5,
+        "t1_wins": 3,
+        "t2_wins": 2,
+        "t1_win_pct": 60.0
+      },
+      "Punjab Kings": {
+        "total": 33,
+        "t1_wins": 16,
+        "t2_wins": 17,
+        "t1_win_pct": 48.5
+      },
+      "Rajasthan Royals": {
+        "total": 29,
+        "t1_wins": 14,
+        "t2_wins": 15,
+        "t1_win_pct": 48.3
+      },
+      "Rising Pune Supergiant": {
+        "total": 4,
+        "t1_wins": 2,
+        "t2_wins": 2,
+        "t1_win_pct": 50.0
+      },
+      "Royal Challengers Bengaluru": {
+        "total": 31,
+        "t1_wins": 12,
+        "t2_wins": 19,
+        "t1_win_pct": 38.7
+      },
+      "Sunrisers Hyderabad": {
+        "total": 24,
+        "t1_wins": 11,
+        "t2_wins": 13,
+        "t1_win_pct": 45.8
+      }
+    },
+    "Gujarat Lions": {
+      "Chennai Super Kings": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Deccan Chargers": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Delhi Capitals": {
+        "total": 4,
+        "t1_wins": 1,
+        "t2_wins": 3,
+        "t1_win_pct": 25.0
+      },
+      "Gujarat Titans": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Kochi Tuskers Kerala": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Kolkata Knight Riders": {
+        "total": 4,
+        "t1_wins": 3,
+        "t2_wins": 1,
+        "t1_win_pct": 75.0
+      },
+      "Lucknow Super Giants": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Mumbai Indians": {
+        "total": 3,
+        "t1_wins": 2,
+        "t2_wins": 1,
+        "t1_win_pct": 66.7
+      },
+      "Pune Warriors": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Punjab Kings": {
+        "total": 4,
+        "t1_wins": 2,
+        "t2_wins": 2,
+        "t1_win_pct": 50.0
+      },
+      "Rajasthan Royals": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Rising Pune Supergiant": {
+        "total": 4,
+        "t1_wins": 3,
+        "t2_wins": 1,
+        "t1_win_pct": 75.0
+      },
+      "Royal Challengers Bengaluru": {
+        "total": 5,
+        "t1_wins": 2,
+        "t2_wins": 3,
+        "t1_win_pct": 40.0
+      },
+      "Sunrisers Hyderabad": {
+        "total": 5,
+        "t1_wins": 0,
+        "t2_wins": 5,
+        "t1_win_pct": 0.0
+      }
+    },
+    "Gujarat Titans": {
+      "Chennai Super Kings": {
+        "total": 8,
+        "t1_wins": 4,
+        "t2_wins": 4,
+        "t1_win_pct": 50.0
+      },
+      "Deccan Chargers": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Delhi Capitals": {
+        "total": 7,
+        "t1_wins": 4,
+        "t2_wins": 3,
+        "t1_win_pct": 57.1
+      },
+      "Gujarat Lions": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Kochi Tuskers Kerala": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Kolkata Knight Riders": {
+        "total": 4,
+        "t1_wins": 3,
+        "t2_wins": 1,
+        "t1_win_pct": 75.0
+      },
+      "Lucknow Super Giants": {
+        "total": 7,
+        "t1_wins": 4,
+        "t2_wins": 3,
+        "t1_win_pct": 57.1
+      },
+      "Mumbai Indians": {
+        "total": 8,
+        "t1_wins": 5,
+        "t2_wins": 3,
+        "t1_win_pct": 62.5
+      },
+      "Pune Warriors": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Punjab Kings": {
+        "total": 6,
+        "t1_wins": 3,
+        "t2_wins": 3,
+        "t1_win_pct": 50.0
+      },
+      "Rajasthan Royals": {
+        "total": 8,
+        "t1_wins": 6,
+        "t2_wins": 2,
+        "t1_win_pct": 75.0
+      },
+      "Rising Pune Supergiant": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Royal Challengers Bengaluru": {
+        "total": 6,
+        "t1_wins": 3,
+        "t2_wins": 3,
+        "t1_win_pct": 50.0
+      },
+      "Sunrisers Hyderabad": {
+        "total": 6,
+        "t1_wins": 5,
+        "t2_wins": 1,
+        "t1_win_pct": 83.3
+      }
+    },
+    "Kochi Tuskers Kerala": {
+      "Chennai Super Kings": {
+        "total": 2,
+        "t1_wins": 1,
+        "t2_wins": 1,
+        "t1_win_pct": 50.0
+      },
+      "Deccan Chargers": {
+        "total": 1,
+        "t1_wins": 0,
+        "t2_wins": 1,
+        "t1_win_pct": 0.0
+      },
+      "Delhi Capitals": {
+        "total": 2,
+        "t1_wins": 1,
+        "t2_wins": 1,
+        "t1_win_pct": 50.0
+      },
+      "Gujarat Lions": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Gujarat Titans": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Kolkata Knight Riders": {
+        "total": 2,
+        "t1_wins": 2,
+        "t2_wins": 0,
+        "t1_win_pct": 100.0
+      },
+      "Lucknow Super Giants": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Mumbai Indians": {
+        "total": 1,
+        "t1_wins": 1,
+        "t2_wins": 0,
+        "t1_win_pct": 100.0
+      },
+      "Pune Warriors": {
+        "total": 1,
+        "t1_wins": 0,
+        "t2_wins": 1,
+        "t1_win_pct": 0.0
+      },
+      "Punjab Kings": {
+        "total": 1,
+        "t1_wins": 0,
+        "t2_wins": 1,
+        "t1_win_pct": 0.0
+      },
+      "Rajasthan Royals": {
+        "total": 2,
+        "t1_wins": 1,
+        "t2_wins": 1,
+        "t1_win_pct": 50.0
+      },
+      "Rising Pune Supergiant": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Royal Challengers Bengaluru": {
+        "total": 2,
+        "t1_wins": 0,
+        "t2_wins": 2,
+        "t1_win_pct": 0.0
+      },
+      "Sunrisers Hyderabad": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      }
+    },
+    "Kolkata Knight Riders": {
+      "Chennai Super Kings": {
+        "total": 31,
+        "t1_wins": 11,
+        "t2_wins": 20,
+        "t1_win_pct": 35.5
+      },
+      "Deccan Chargers": {
+        "total": 9,
+        "t1_wins": 7,
+        "t2_wins": 2,
+        "t1_win_pct": 77.8
+      },
+      "Delhi Capitals": {
+        "total": 33,
+        "t1_wins": 19,
+        "t2_wins": 14,
+        "t1_win_pct": 57.6
+      },
+      "Gujarat Lions": {
+        "total": 4,
+        "t1_wins": 1,
+        "t2_wins": 3,
+        "t1_win_pct": 25.0
+      },
+      "Gujarat Titans": {
+        "total": 4,
+        "t1_wins": 1,
+        "t2_wins": 3,
+        "t1_win_pct": 25.0
+      },
+      "Kochi Tuskers Kerala": {
+        "total": 2,
+        "t1_wins": 0,
+        "t2_wins": 2,
+        "t1_win_pct": 0.0
+      },
+      "Lucknow Super Giants": {
+        "total": 6,
+        "t1_wins": 2,
+        "t2_wins": 4,
+        "t1_win_pct": 33.3
+      },
+      "Mumbai Indians": {
+        "total": 35,
+        "t1_wins": 11,
+        "t2_wins": 24,
+        "t1_win_pct": 31.4
+      },
+      "Pune Warriors": {
+        "total": 5,
+        "t1_wins": 4,
+        "t2_wins": 1,
+        "t1_win_pct": 80.0
+      },
+      "Punjab Kings": {
+        "total": 34,
+        "t1_wins": 21,
+        "t2_wins": 13,
+        "t1_win_pct": 61.8
+      },
+      "Rajasthan Royals": {
+        "total": 28,
+        "t1_wins": 16,
+        "t2_wins": 12,
+        "t1_win_pct": 57.1
+      },
+      "Rising Pune Supergiant": {
+        "total": 4,
+        "t1_wins": 3,
+        "t2_wins": 1,
+        "t1_win_pct": 75.0
+      },
+      "Royal Challengers Bengaluru": {
+        "total": 35,
+        "t1_wins": 20,
+        "t2_wins": 15,
+        "t1_win_pct": 57.1
+      },
+      "Sunrisers Hyderabad": {
+        "total": 29,
+        "t1_wins": 19,
+        "t2_wins": 10,
+        "t1_win_pct": 65.5
+      }
+    },
+    "Lucknow Super Giants": {
+      "Chennai Super Kings": {
+        "total": 5,
+        "t1_wins": 3,
+        "t2_wins": 2,
+        "t1_win_pct": 60.0
+      },
+      "Deccan Chargers": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Delhi Capitals": {
+        "total": 7,
+        "t1_wins": 3,
+        "t2_wins": 4,
+        "t1_win_pct": 42.9
+      },
+      "Gujarat Lions": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Gujarat Titans": {
+        "total": 7,
+        "t1_wins": 3,
+        "t2_wins": 4,
+        "t1_win_pct": 42.9
+      },
+      "Kochi Tuskers Kerala": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Kolkata Knight Riders": {
+        "total": 6,
+        "t1_wins": 4,
+        "t2_wins": 2,
+        "t1_win_pct": 66.7
+      },
+      "Mumbai Indians": {
+        "total": 8,
+        "t1_wins": 6,
+        "t2_wins": 2,
+        "t1_win_pct": 75.0
+      },
+      "Pune Warriors": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Punjab Kings": {
+        "total": 6,
+        "t1_wins": 3,
+        "t2_wins": 3,
+        "t1_win_pct": 50.0
+      },
+      "Rajasthan Royals": {
+        "total": 6,
+        "t1_wins": 2,
+        "t2_wins": 4,
+        "t1_win_pct": 33.3
+      },
+      "Rising Pune Supergiant": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Royal Challengers Bengaluru": {
+        "total": 6,
+        "t1_wins": 2,
+        "t2_wins": 4,
+        "t1_win_pct": 33.3
+      },
+      "Sunrisers Hyderabad": {
+        "total": 6,
+        "t1_wins": 4,
+        "t2_wins": 2,
+        "t1_win_pct": 66.7
+      }
+    },
+    "Mumbai Indians": {
+      "Chennai Super Kings": {
+        "total": 39,
+        "t1_wins": 21,
+        "t2_wins": 18,
+        "t1_win_pct": 53.8
+      },
+      "Deccan Chargers": {
+        "total": 10,
+        "t1_wins": 6,
+        "t2_wins": 4,
+        "t1_win_pct": 60.0
+      },
+      "Delhi Capitals": {
+        "total": 37,
+        "t1_wins": 21,
+        "t2_wins": 16,
+        "t1_win_pct": 56.8
+      },
+      "Gujarat Lions": {
+        "total": 3,
+        "t1_wins": 1,
+        "t2_wins": 2,
+        "t1_win_pct": 33.3
+      },
+      "Gujarat Titans": {
+        "total": 8,
+        "t1_wins": 3,
+        "t2_wins": 5,
+        "t1_win_pct": 37.5
+      },
+      "Kochi Tuskers Kerala": {
+        "total": 1,
+        "t1_wins": 0,
+        "t2_wins": 1,
+        "t1_win_pct": 0.0
+      },
+      "Kolkata Knight Riders": {
+        "total": 35,
+        "t1_wins": 24,
+        "t2_wins": 11,
+        "t1_win_pct": 68.6
+      },
+      "Lucknow Super Giants": {
+        "total": 8,
+        "t1_wins": 2,
+        "t2_wins": 6,
+        "t1_win_pct": 25.0
+      },
+      "Pune Warriors": {
+        "total": 6,
+        "t1_wins": 5,
+        "t2_wins": 1,
+        "t1_win_pct": 83.3
+      },
+      "Punjab Kings": {
+        "total": 33,
+        "t1_wins": 17,
+        "t2_wins": 16,
+        "t1_win_pct": 51.5
+      },
+      "Rajasthan Royals": {
+        "total": 30,
+        "t1_wins": 16,
+        "t2_wins": 14,
+        "t1_win_pct": 53.3
+      },
+      "Rising Pune Supergiant": {
+        "total": 6,
+        "t1_wins": 2,
+        "t2_wins": 4,
+        "t1_win_pct": 33.3
+      },
+      "Royal Challengers Bengaluru": {
+        "total": 33,
+        "t1_wins": 19,
+        "t2_wins": 14,
+        "t1_win_pct": 57.6
+      },
+      "Sunrisers Hyderabad": {
+        "total": 24,
+        "t1_wins": 14,
+        "t2_wins": 10,
+        "t1_win_pct": 58.3
+      }
+    },
+    "Pune Warriors": {
+      "Chennai Super Kings": {
+        "total": 6,
+        "t1_wins": 2,
+        "t2_wins": 4,
+        "t1_win_pct": 33.3
+      },
+      "Deccan Chargers": {
+        "total": 4,
+        "t1_wins": 1,
+        "t2_wins": 3,
+        "t1_win_pct": 25.0
+      },
+      "Delhi Capitals": {
+        "total": 5,
+        "t1_wins": 2,
+        "t2_wins": 3,
+        "t1_win_pct": 40.0
+      },
+      "Gujarat Lions": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Gujarat Titans": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Kochi Tuskers Kerala": {
+        "total": 1,
+        "t1_wins": 1,
+        "t2_wins": 0,
+        "t1_win_pct": 100.0
+      },
+      "Kolkata Knight Riders": {
+        "total": 5,
+        "t1_wins": 1,
+        "t2_wins": 4,
+        "t1_win_pct": 20.0
+      },
+      "Lucknow Super Giants": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Mumbai Indians": {
+        "total": 6,
+        "t1_wins": 1,
+        "t2_wins": 5,
+        "t1_win_pct": 16.7
+      },
+      "Punjab Kings": {
+        "total": 6,
+        "t1_wins": 3,
+        "t2_wins": 3,
+        "t1_win_pct": 50.0
+      },
+      "Rajasthan Royals": {
+        "total": 5,
+        "t1_wins": 1,
+        "t2_wins": 4,
+        "t1_win_pct": 20.0
+      },
+      "Rising Pune Supergiant": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Royal Challengers Bengaluru": {
+        "total": 5,
+        "t1_wins": 0,
+        "t2_wins": 5,
+        "t1_win_pct": 0.0
+      },
+      "Sunrisers Hyderabad": {
+        "total": 2,
+        "t1_wins": 0,
+        "t2_wins": 2,
+        "t1_win_pct": 0.0
+      }
+    },
+    "Punjab Kings": {
+      "Chennai Super Kings": {
+        "total": 31,
+        "t1_wins": 15,
+        "t2_wins": 16,
+        "t1_win_pct": 48.4
+      },
+      "Deccan Chargers": {
+        "total": 10,
+        "t1_wins": 7,
+        "t2_wins": 3,
+        "t1_win_pct": 70.0
+      },
+      "Delhi Capitals": {
+        "total": 33,
+        "t1_wins": 17,
+        "t2_wins": 16,
+        "t1_win_pct": 51.5
+      },
+      "Gujarat Lions": {
+        "total": 4,
+        "t1_wins": 2,
+        "t2_wins": 2,
+        "t1_win_pct": 50.0
+      },
+      "Gujarat Titans": {
+        "total": 6,
+        "t1_wins": 3,
+        "t2_wins": 3,
+        "t1_win_pct": 50.0
+      },
+      "Kochi Tuskers Kerala": {
+        "total": 1,
+        "t1_wins": 1,
+        "t2_wins": 0,
+        "t1_win_pct": 100.0
+      },
+      "Kolkata Knight Riders": {
+        "total": 34,
+        "t1_wins": 13,
+        "t2_wins": 21,
+        "t1_win_pct": 38.2
+      },
+      "Lucknow Super Giants": {
+        "total": 6,
+        "t1_wins": 3,
+        "t2_wins": 3,
+        "t1_win_pct": 50.0
+      },
+      "Mumbai Indians": {
+        "total": 33,
+        "t1_wins": 16,
+        "t2_wins": 17,
+        "t1_win_pct": 48.5
+      },
+      "Pune Warriors": {
+        "total": 6,
+        "t1_wins": 3,
+        "t2_wins": 3,
+        "t1_win_pct": 50.0
+      },
+      "Rajasthan Royals": {
+        "total": 29,
+        "t1_wins": 12,
+        "t2_wins": 17,
+        "t1_win_pct": 41.4
+      },
+      "Rising Pune Supergiant": {
+        "total": 4,
+        "t1_wins": 2,
+        "t2_wins": 2,
+        "t1_win_pct": 50.0
+      },
+      "Royal Challengers Bengaluru": {
+        "total": 37,
+        "t1_wins": 18,
+        "t2_wins": 19,
+        "t1_win_pct": 48.6
+      },
+      "Sunrisers Hyderabad": {
+        "total": 24,
+        "t1_wins": 7,
+        "t2_wins": 17,
+        "t1_win_pct": 29.2
+      }
+    },
+    "Rajasthan Royals": {
+      "Chennai Super Kings": {
+        "total": 31,
+        "t1_wins": 15,
+        "t2_wins": 16,
+        "t1_win_pct": 48.4
+      },
+      "Deccan Chargers": {
+        "total": 9,
+        "t1_wins": 7,
+        "t2_wins": 2,
+        "t1_win_pct": 77.8
+      },
+      "Delhi Capitals": {
+        "total": 29,
+        "t1_wins": 15,
+        "t2_wins": 14,
+        "t1_win_pct": 51.7
+      },
+      "Gujarat Lions": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Gujarat Titans": {
+        "total": 8,
+        "t1_wins": 2,
+        "t2_wins": 6,
+        "t1_win_pct": 25.0
+      },
+      "Kochi Tuskers Kerala": {
+        "total": 2,
+        "t1_wins": 1,
+        "t2_wins": 1,
+        "t1_win_pct": 50.0
+      },
+      "Kolkata Knight Riders": {
+        "total": 28,
+        "t1_wins": 12,
+        "t2_wins": 16,
+        "t1_win_pct": 42.9
+      },
+      "Lucknow Super Giants": {
+        "total": 6,
+        "t1_wins": 4,
+        "t2_wins": 2,
+        "t1_win_pct": 66.7
+      },
+      "Mumbai Indians": {
+        "total": 30,
+        "t1_wins": 14,
+        "t2_wins": 16,
+        "t1_win_pct": 46.7
+      },
+      "Pune Warriors": {
+        "total": 5,
+        "t1_wins": 4,
+        "t2_wins": 1,
+        "t1_win_pct": 80.0
+      },
+      "Punjab Kings": {
+        "total": 29,
+        "t1_wins": 17,
+        "t2_wins": 12,
+        "t1_win_pct": 58.6
+      },
+      "Rising Pune Supergiant": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Royal Challengers Bengaluru": {
+        "total": 31,
+        "t1_wins": 14,
+        "t2_wins": 17,
+        "t1_win_pct": 45.2
+      },
+      "Sunrisers Hyderabad": {
+        "total": 21,
+        "t1_wins": 9,
+        "t2_wins": 12,
+        "t1_win_pct": 42.9
+      }
+    },
+    "Rising Pune Supergiant": {
+      "Chennai Super Kings": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Deccan Chargers": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Delhi Capitals": {
+        "total": 4,
+        "t1_wins": 2,
+        "t2_wins": 2,
+        "t1_win_pct": 50.0
+      },
+      "Gujarat Lions": {
+        "total": 4,
+        "t1_wins": 1,
+        "t2_wins": 3,
+        "t1_win_pct": 25.0
+      },
+      "Gujarat Titans": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Kochi Tuskers Kerala": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Kolkata Knight Riders": {
+        "total": 4,
+        "t1_wins": 1,
+        "t2_wins": 3,
+        "t1_win_pct": 25.0
+      },
+      "Lucknow Super Giants": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Mumbai Indians": {
+        "total": 6,
+        "t1_wins": 4,
+        "t2_wins": 2,
+        "t1_win_pct": 66.7
+      },
+      "Pune Warriors": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Punjab Kings": {
+        "total": 4,
+        "t1_wins": 2,
+        "t2_wins": 2,
+        "t1_win_pct": 50.0
+      },
+      "Rajasthan Royals": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Royal Challengers Bengaluru": {
+        "total": 4,
+        "t1_wins": 2,
+        "t2_wins": 2,
+        "t1_win_pct": 50.0
+      },
+      "Sunrisers Hyderabad": {
+        "total": 4,
+        "t1_wins": 3,
+        "t2_wins": 1,
+        "t1_win_pct": 75.0
+      }
+    },
+    "Royal Challengers Bengaluru": {
+      "Chennai Super Kings": {
+        "total": 34,
+        "t1_wins": 13,
+        "t2_wins": 21,
+        "t1_win_pct": 38.2
+      },
+      "Deccan Chargers": {
+        "total": 11,
+        "t1_wins": 5,
+        "t2_wins": 6,
+        "t1_win_pct": 45.5
+      },
+      "Delhi Capitals": {
+        "total": 31,
+        "t1_wins": 19,
+        "t2_wins": 12,
+        "t1_win_pct": 61.3
+      },
+      "Gujarat Lions": {
+        "total": 5,
+        "t1_wins": 3,
+        "t2_wins": 2,
+        "t1_win_pct": 60.0
+      },
+      "Gujarat Titans": {
+        "total": 6,
+        "t1_wins": 3,
+        "t2_wins": 3,
+        "t1_win_pct": 50.0
+      },
+      "Kochi Tuskers Kerala": {
+        "total": 2,
+        "t1_wins": 2,
+        "t2_wins": 0,
+        "t1_win_pct": 100.0
+      },
+      "Kolkata Knight Riders": {
+        "total": 35,
+        "t1_wins": 15,
+        "t2_wins": 20,
+        "t1_win_pct": 42.9
+      },
+      "Lucknow Super Giants": {
+        "total": 6,
+        "t1_wins": 4,
+        "t2_wins": 2,
+        "t1_win_pct": 66.7
+      },
+      "Mumbai Indians": {
+        "total": 33,
+        "t1_wins": 14,
+        "t2_wins": 19,
+        "t1_win_pct": 42.4
+      },
+      "Pune Warriors": {
+        "total": 5,
+        "t1_wins": 5,
+        "t2_wins": 0,
+        "t1_win_pct": 100.0
+      },
+      "Punjab Kings": {
+        "total": 37,
+        "t1_wins": 19,
+        "t2_wins": 18,
+        "t1_win_pct": 51.4
+      },
+      "Rajasthan Royals": {
+        "total": 31,
+        "t1_wins": 17,
+        "t2_wins": 14,
+        "t1_win_pct": 54.8
+      },
+      "Rising Pune Supergiant": {
+        "total": 4,
+        "t1_wins": 2,
+        "t2_wins": 2,
+        "t1_win_pct": 50.0
+      },
+      "Sunrisers Hyderabad": {
+        "total": 24,
+        "t1_wins": 11,
+        "t2_wins": 13,
+        "t1_win_pct": 45.8
+      }
+    },
+    "Sunrisers Hyderabad": {
+      "Chennai Super Kings": {
+        "total": 22,
+        "t1_wins": 7,
+        "t2_wins": 15,
+        "t1_win_pct": 31.8
+      },
+      "Deccan Chargers": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Delhi Capitals": {
+        "total": 24,
+        "t1_wins": 13,
+        "t2_wins": 11,
+        "t1_win_pct": 54.2
+      },
+      "Gujarat Lions": {
+        "total": 5,
+        "t1_wins": 5,
+        "t2_wins": 0,
+        "t1_win_pct": 100.0
+      },
+      "Gujarat Titans": {
+        "total": 6,
+        "t1_wins": 1,
+        "t2_wins": 5,
+        "t1_win_pct": 16.7
+      },
+      "Kochi Tuskers Kerala": {
+        "total": 0,
+        "t1_wins": 0,
+        "t2_wins": 0,
+        "t1_win_pct": 50.0
+      },
+      "Kolkata Knight Riders": {
+        "total": 29,
+        "t1_wins": 10,
+        "t2_wins": 19,
+        "t1_win_pct": 34.5
+      },
+      "Lucknow Super Giants": {
+        "total": 6,
+        "t1_wins": 2,
+        "t2_wins": 4,
+        "t1_win_pct": 33.3
+      },
+      "Mumbai Indians": {
+        "total": 24,
+        "t1_wins": 10,
+        "t2_wins": 14,
+        "t1_win_pct": 41.7
+      },
+      "Pune Warriors": {
+        "total": 2,
+        "t1_wins": 2,
+        "t2_wins": 0,
+        "t1_win_pct": 100.0
+      },
+      "Punjab Kings": {
+        "total": 24,
+        "t1_wins": 17,
+        "t2_wins": 7,
+        "t1_win_pct": 70.8
+      },
+      "Rajasthan Royals": {
+        "total": 21,
+        "t1_wins": 12,
+        "t2_wins": 9,
+        "t1_win_pct": 57.1
+      },
+      "Rising Pune Supergiant": {
+        "total": 4,
+        "t1_wins": 1,
+        "t2_wins": 3,
+        "t1_win_pct": 25.0
+      },
+      "Royal Challengers Bengaluru": {
+        "total": 24,
+        "t1_wins": 13,
+        "t2_wins": 11,
+        "t1_win_pct": 54.2
+      }
+    }
+  },
+  "venues_data": {
+    "Arun Jaitley Stadium, Delhi": {
+      "total_matches": 94,
+      "bat_first_wins": 46,
+      "chase_wins": 48,
+      "bat_first_pct": 48.9,
+      "chase_pct": 51.1,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 12,
+          "won": 8,
+          "win_pct": 66.7
+        },
+        "Deccan Chargers": {
+          "played": 4,
+          "won": 2,
+          "win_pct": 50.0
+        },
+        "Delhi Capitals": {
+          "played": 84,
+          "won": 36,
+          "win_pct": 42.9
+        },
+        "Gujarat Lions": {
+          "played": 3,
+          "won": 1,
+          "win_pct": 33.3
+        },
+        "Gujarat Titans": {
+          "played": 3,
+          "won": 2,
+          "win_pct": 66.7
+        },
+        "Kochi Tuskers Kerala": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Kolkata Knight Riders": {
+          "played": 12,
+          "won": 6,
+          "win_pct": 50.0
+        },
+        "Lucknow Super Giants": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Mumbai Indians": {
+          "played": 16,
+          "won": 8,
+          "win_pct": 50.0
+        },
+        "Pune Warriors": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Punjab Kings": {
+          "played": 12,
+          "won": 6,
+          "win_pct": 50.0
+        },
+        "Rajasthan Royals": {
+          "played": 13,
+          "won": 6,
+          "win_pct": 46.2
+        },
+        "Rising Pune Supergiant": {
+          "played": 2,
+          "won": 1,
+          "win_pct": 50.0
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 11,
+          "won": 7,
+          "win_pct": 63.6
+        },
+        "Sunrisers Hyderabad": {
+          "played": 13,
+          "won": 9,
+          "win_pct": 69.2
+        }
+      }
+    },
+    "BRSABV Ekana Cricket Stadium, Lucknow": {
+      "total_matches": 21,
+      "bat_first_wins": 10,
+      "chase_wins": 11,
+      "bat_first_pct": 47.6,
+      "chase_pct": 52.4,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 2,
+          "won": 1,
+          "win_pct": 50.0
+        },
+        "Delhi Capitals": {
+          "played": 3,
+          "won": 2,
+          "win_pct": 66.7
+        },
+        "Gujarat Titans": {
+          "played": 3,
+          "won": 1,
+          "win_pct": 33.3
+        },
+        "Kolkata Knight Riders": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Lucknow Super Giants": {
+          "played": 20,
+          "won": 9,
+          "win_pct": 45.0
+        },
+        "Mumbai Indians": {
+          "played": 3,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Punjab Kings": {
+          "played": 3,
+          "won": 2,
+          "win_pct": 66.7
+        },
+        "Rajasthan Royals": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 3,
+          "won": 2,
+          "win_pct": 66.7
+        },
+        "Sunrisers Hyderabad": {
+          "played": 3,
+          "won": 2,
+          "win_pct": 66.7
+        }
+      }
+    },
+    "Barabati Stadium": {
+      "total_matches": 7,
+      "bat_first_wins": 2,
+      "chase_wins": 5,
+      "bat_first_pct": 28.6,
+      "chase_pct": 71.4,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Deccan Chargers": {
+          "played": 4,
+          "won": 3,
+          "win_pct": 75.0
+        },
+        "Delhi Capitals": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Kolkata Knight Riders": {
+          "played": 3,
+          "won": 3,
+          "win_pct": 100.0
+        },
+        "Mumbai Indians": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Pune Warriors": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Punjab Kings": {
+          "played": 3,
+          "won": 1,
+          "win_pct": 33.3
+        }
+      }
+    },
+    "Barsapara Cricket Stadium, Guwahati": {
+      "total_matches": 5,
+      "bat_first_wins": 3,
+      "chase_wins": 2,
+      "bat_first_pct": 60.0,
+      "chase_pct": 40.0,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Delhi Capitals": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Kolkata Knight Riders": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Punjab Kings": {
+          "played": 2,
+          "won": 2,
+          "win_pct": 100.0
+        },
+        "Rajasthan Royals": {
+          "played": 5,
+          "won": 2,
+          "win_pct": 40.0
+        }
+      }
+    },
+    "Brabourne Stadium, Mumbai": {
+      "total_matches": 27,
+      "bat_first_wins": 13,
+      "chase_wins": 14,
+      "bat_first_pct": 48.1,
+      "chase_pct": 51.9,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 5,
+          "won": 1,
+          "win_pct": 20.0
+        },
+        "Deccan Chargers": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Delhi Capitals": {
+          "played": 6,
+          "won": 4,
+          "win_pct": 66.7
+        },
+        "Gujarat Titans": {
+          "played": 3,
+          "won": 2,
+          "win_pct": 66.7
+        },
+        "Kolkata Knight Riders": {
+          "played": 5,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Lucknow Super Giants": {
+          "played": 3,
+          "won": 2,
+          "win_pct": 66.7
+        },
+        "Mumbai Indians": {
+          "played": 11,
+          "won": 7,
+          "win_pct": 63.6
+        },
+        "Punjab Kings": {
+          "played": 5,
+          "won": 2,
+          "win_pct": 40.0
+        },
+        "Rajasthan Royals": {
+          "played": 7,
+          "won": 5,
+          "win_pct": 71.4
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 4,
+          "won": 1,
+          "win_pct": 25.0
+        },
+        "Sunrisers Hyderabad": {
+          "played": 4,
+          "won": 3,
+          "win_pct": 75.0
+        }
+      }
+    },
+    "Buffalo Park": {
+      "total_matches": 3,
+      "bat_first_wins": 2,
+      "chase_wins": 1,
+      "bat_first_pct": 66.7,
+      "chase_pct": 33.3,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Deccan Chargers": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Delhi Capitals": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Kolkata Knight Riders": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Mumbai Indians": {
+          "played": 2,
+          "won": 1,
+          "win_pct": 50.0
+        }
+      }
+    },
+    "De Beers Diamond Oval": {
+      "total_matches": 3,
+      "bat_first_wins": 1,
+      "chase_wins": 2,
+      "bat_first_pct": 33.3,
+      "chase_pct": 66.7,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Deccan Chargers": {
+          "played": 2,
+          "won": 1,
+          "win_pct": 50.0
+        },
+        "Punjab Kings": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Rajasthan Royals": {
+          "played": 2,
+          "won": 0,
+          "win_pct": 0.0
+        }
+      }
+    },
+    "Dr DY Patil Sports Academy, Mumbai": {
+      "total_matches": 37,
+      "bat_first_wins": 16,
+      "chase_wins": 21,
+      "bat_first_pct": 43.2,
+      "chase_pct": 56.8,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 8,
+          "won": 6,
+          "win_pct": 75.0
+        },
+        "Deccan Chargers": {
+          "played": 6,
+          "won": 2,
+          "win_pct": 33.3
+        },
+        "Delhi Capitals": {
+          "played": 6,
+          "won": 3,
+          "win_pct": 50.0
+        },
+        "Gujarat Titans": {
+          "played": 4,
+          "won": 2,
+          "win_pct": 50.0
+        },
+        "Kochi Tuskers Kerala": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Kolkata Knight Riders": {
+          "played": 6,
+          "won": 3,
+          "win_pct": 50.0
+        },
+        "Lucknow Super Giants": {
+          "played": 4,
+          "won": 3,
+          "win_pct": 75.0
+        },
+        "Mumbai Indians": {
+          "played": 11,
+          "won": 6,
+          "win_pct": 54.5
+        },
+        "Pune Warriors": {
+          "played": 7,
+          "won": 2,
+          "win_pct": 28.6
+        },
+        "Punjab Kings": {
+          "played": 5,
+          "won": 2,
+          "win_pct": 40.0
+        },
+        "Rajasthan Royals": {
+          "played": 6,
+          "won": 2,
+          "win_pct": 33.3
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 6,
+          "won": 3,
+          "win_pct": 50.0
+        },
+        "Sunrisers Hyderabad": {
+          "played": 4,
+          "won": 3,
+          "win_pct": 75.0
+        }
+      }
+    },
+    "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam": {
+      "total_matches": 17,
+      "bat_first_wins": 7,
+      "chase_wins": 10,
+      "bat_first_pct": 41.2,
+      "chase_pct": 58.8,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 3,
+          "won": 2,
+          "win_pct": 66.7
+        },
+        "Deccan Chargers": {
+          "played": 2,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Delhi Capitals": {
+          "played": 9,
+          "won": 5,
+          "win_pct": 55.6
+        },
+        "Kolkata Knight Riders": {
+          "played": 2,
+          "won": 1,
+          "win_pct": 50.0
+        },
+        "Lucknow Super Giants": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Mumbai Indians": {
+          "played": 4,
+          "won": 2,
+          "win_pct": 50.0
+        },
+        "Punjab Kings": {
+          "played": 2,
+          "won": 1,
+          "win_pct": 50.0
+        },
+        "Rajasthan Royals": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Rising Pune Supergiant": {
+          "played": 3,
+          "won": 2,
+          "win_pct": 66.7
+        },
+        "Sunrisers Hyderabad": {
+          "played": 7,
+          "won": 3,
+          "win_pct": 42.9
+        }
+      }
+    },
+    "Dubai International Cricket Stadium, Dubai": {
+      "total_matches": 43,
+      "bat_first_wins": 23,
+      "chase_wins": 20,
+      "bat_first_pct": 53.5,
+      "chase_pct": 46.5,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 14,
+          "won": 9,
+          "win_pct": 64.3
+        },
+        "Delhi Capitals": {
+          "played": 14,
+          "won": 6,
+          "win_pct": 42.9
+        },
+        "Kolkata Knight Riders": {
+          "played": 7,
+          "won": 3,
+          "win_pct": 42.9
+        },
+        "Mumbai Indians": {
+          "played": 8,
+          "won": 3,
+          "win_pct": 37.5
+        },
+        "Punjab Kings": {
+          "played": 9,
+          "won": 6,
+          "win_pct": 66.7
+        },
+        "Rajasthan Royals": {
+          "played": 10,
+          "won": 2,
+          "win_pct": 20.0
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 11,
+          "won": 7,
+          "win_pct": 63.6
+        },
+        "Sunrisers Hyderabad": {
+          "played": 13,
+          "won": 7,
+          "win_pct": 53.8
+        }
+      }
+    },
+    "Eden Gardens, Kolkata": {
+      "total_matches": 99,
+      "bat_first_wins": 45,
+      "chase_wins": 54,
+      "bat_first_pct": 45.5,
+      "chase_pct": 54.5,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 13,
+          "won": 7,
+          "win_pct": 53.8
+        },
+        "Deccan Chargers": {
+          "played": 3,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Delhi Capitals": {
+          "played": 10,
+          "won": 2,
+          "win_pct": 20.0
+        },
+        "Gujarat Lions": {
+          "played": 2,
+          "won": 2,
+          "win_pct": 100.0
+        },
+        "Gujarat Titans": {
+          "played": 3,
+          "won": 3,
+          "win_pct": 100.0
+        },
+        "Kochi Tuskers Kerala": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Kolkata Knight Riders": {
+          "played": 94,
+          "won": 54,
+          "win_pct": 57.4
+        },
+        "Lucknow Super Giants": {
+          "played": 4,
+          "won": 2,
+          "win_pct": 50.0
+        },
+        "Mumbai Indians": {
+          "played": 14,
+          "won": 10,
+          "win_pct": 71.4
+        },
+        "Pune Warriors": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Punjab Kings": {
+          "played": 13,
+          "won": 4,
+          "win_pct": 30.8
+        },
+        "Rajasthan Royals": {
+          "played": 13,
+          "won": 4,
+          "win_pct": 30.8
+        },
+        "Rising Pune Supergiant": {
+          "played": 2,
+          "won": 1,
+          "win_pct": 50.0
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 14,
+          "won": 6,
+          "win_pct": 42.9
+        },
+        "Sunrisers Hyderabad": {
+          "played": 11,
+          "won": 3,
+          "win_pct": 27.3
+        }
+      }
+    },
+    "Green Park": {
+      "total_matches": 4,
+      "bat_first_wins": 1,
+      "chase_wins": 3,
+      "bat_first_pct": 25.0,
+      "chase_pct": 75.0,
+      "team_records": {
+        "Delhi Capitals": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Gujarat Lions": {
+          "played": 4,
+          "won": 2,
+          "win_pct": 50.0
+        },
+        "Kolkata Knight Riders": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Mumbai Indians": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Sunrisers Hyderabad": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        }
+      }
+    },
+    "HPCA Stadium, Dharamsala": {
+      "total_matches": 14,
+      "bat_first_wins": 10,
+      "chase_wins": 4,
+      "bat_first_pct": 71.4,
+      "chase_pct": 28.6,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 3,
+          "won": 2,
+          "win_pct": 66.7
+        },
+        "Deccan Chargers": {
+          "played": 2,
+          "won": 2,
+          "win_pct": 100.0
+        },
+        "Delhi Capitals": {
+          "played": 4,
+          "won": 2,
+          "win_pct": 50.0
+        },
+        "Lucknow Super Giants": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Mumbai Indians": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Punjab Kings": {
+          "played": 14,
+          "won": 6,
+          "win_pct": 42.9
+        },
+        "Rajasthan Royals": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 2,
+          "won": 1,
+          "win_pct": 50.0
+        }
+      }
+    },
+    "Holkar Cricket Stadium": {
+      "total_matches": 9,
+      "bat_first_wins": 3,
+      "chase_wins": 6,
+      "bat_first_pct": 33.3,
+      "chase_pct": 66.7,
+      "team_records": {
+        "Kochi Tuskers Kerala": {
+          "played": 2,
+          "won": 1,
+          "win_pct": 50.0
+        },
+        "Kolkata Knight Riders": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Mumbai Indians": {
+          "played": 2,
+          "won": 2,
+          "win_pct": 100.0
+        },
+        "Punjab Kings": {
+          "played": 8,
+          "won": 4,
+          "win_pct": 50.0
+        },
+        "Rajasthan Royals": {
+          "played": 2,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Rising Pune Supergiant": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 2,
+          "won": 1,
+          "win_pct": 50.0
+        }
+      }
+    },
+    "JSCA International Stadium Complex": {
+      "total_matches": 7,
+      "bat_first_wins": 3,
+      "chase_wins": 4,
+      "bat_first_pct": 42.9,
+      "chase_pct": 57.1,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 5,
+          "won": 3,
+          "win_pct": 60.0
+        },
+        "Kolkata Knight Riders": {
+          "played": 3,
+          "won": 1,
+          "win_pct": 33.3
+        },
+        "Pune Warriors": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Rajasthan Royals": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 3,
+          "won": 1,
+          "win_pct": 33.3
+        },
+        "Sunrisers Hyderabad": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        }
+      }
+    },
+    "Kingsmead": {
+      "total_matches": 15,
+      "bat_first_wins": 9,
+      "chase_wins": 6,
+      "bat_first_pct": 60.0,
+      "chase_pct": 40.0,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 4,
+          "won": 1,
+          "win_pct": 25.0
+        },
+        "Deccan Chargers": {
+          "played": 3,
+          "won": 2,
+          "win_pct": 66.7
+        },
+        "Delhi Capitals": {
+          "played": 3,
+          "won": 3,
+          "win_pct": 100.0
+        },
+        "Kolkata Knight Riders": {
+          "played": 4,
+          "won": 2,
+          "win_pct": 50.0
+        },
+        "Mumbai Indians": {
+          "played": 3,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Punjab Kings": {
+          "played": 6,
+          "won": 2,
+          "win_pct": 33.3
+        },
+        "Rajasthan Royals": {
+          "played": 3,
+          "won": 2,
+          "win_pct": 66.7
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 4,
+          "won": 3,
+          "win_pct": 75.0
+        }
+      }
+    },
+    "M Chinnaswamy Stadium, Bengaluru": {
+      "total_matches": 95,
+      "bat_first_wins": 42,
+      "chase_wins": 53,
+      "bat_first_pct": 44.2,
+      "chase_pct": 55.8,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 12,
+          "won": 6,
+          "win_pct": 50.0
+        },
+        "Deccan Chargers": {
+          "played": 3,
+          "won": 1,
+          "win_pct": 33.3
+        },
+        "Delhi Capitals": {
+          "played": 11,
+          "won": 5,
+          "win_pct": 45.5
+        },
+        "Gujarat Lions": {
+          "played": 3,
+          "won": 1,
+          "win_pct": 33.3
+        },
+        "Gujarat Titans": {
+          "played": 3,
+          "won": 2,
+          "win_pct": 66.7
+        },
+        "Kochi Tuskers Kerala": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Kolkata Knight Riders": {
+          "played": 15,
+          "won": 10,
+          "win_pct": 66.7
+        },
+        "Lucknow Super Giants": {
+          "played": 2,
+          "won": 2,
+          "win_pct": 100.0
+        },
+        "Mumbai Indians": {
+          "played": 13,
+          "won": 9,
+          "win_pct": 69.2
+        },
+        "Pune Warriors": {
+          "played": 3,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Punjab Kings": {
+          "played": 14,
+          "won": 6,
+          "win_pct": 42.9
+        },
+        "Rajasthan Royals": {
+          "played": 8,
+          "won": 4,
+          "win_pct": 50.0
+        },
+        "Rising Pune Supergiant": {
+          "played": 2,
+          "won": 1,
+          "win_pct": 50.0
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 91,
+          "won": 45,
+          "win_pct": 49.5
+        },
+        "Sunrisers Hyderabad": {
+          "played": 9,
+          "won": 3,
+          "win_pct": 33.3
+        }
+      }
+    },
+    "MA Chidambaram Stadium, Chepauk, Chennai": {
+      "total_matches": 89,
+      "bat_first_wins": 52,
+      "chase_wins": 37,
+      "bat_first_pct": 58.4,
+      "chase_pct": 41.6,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 76,
+          "won": 51,
+          "win_pct": 67.1
+        },
+        "Deccan Chargers": {
+          "played": 4,
+          "won": 2,
+          "win_pct": 50.0
+        },
+        "Delhi Capitals": {
+          "played": 11,
+          "won": 4,
+          "win_pct": 36.4
+        },
+        "Gujarat Titans": {
+          "played": 2,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Kochi Tuskers Kerala": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Kolkata Knight Riders": {
+          "played": 16,
+          "won": 6,
+          "win_pct": 37.5
+        },
+        "Lucknow Super Giants": {
+          "played": 3,
+          "won": 1,
+          "win_pct": 33.3
+        },
+        "Mumbai Indians": {
+          "played": 16,
+          "won": 8,
+          "win_pct": 50.0
+        },
+        "Pune Warriors": {
+          "played": 3,
+          "won": 1,
+          "win_pct": 33.3
+        },
+        "Punjab Kings": {
+          "played": 10,
+          "won": 5,
+          "win_pct": 50.0
+        },
+        "Rajasthan Royals": {
+          "played": 10,
+          "won": 2,
+          "win_pct": 20.0
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 14,
+          "won": 6,
+          "win_pct": 42.9
+        },
+        "Sunrisers Hyderabad": {
+          "played": 12,
+          "won": 3,
+          "win_pct": 25.0
+        }
+      }
+    },
+    "Maharaja Yadavindra Singh Stadium, Mullanpur": {
+      "total_matches": 11,
+      "bat_first_wins": 7,
+      "chase_wins": 4,
+      "bat_first_pct": 63.6,
+      "chase_pct": 36.4,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Delhi Capitals": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Gujarat Titans": {
+          "played": 2,
+          "won": 1,
+          "win_pct": 50.0
+        },
+        "Kolkata Knight Riders": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Mumbai Indians": {
+          "played": 2,
+          "won": 2,
+          "win_pct": 100.0
+        },
+        "Punjab Kings": {
+          "played": 10,
+          "won": 3,
+          "win_pct": 30.0
+        },
+        "Rajasthan Royals": {
+          "played": 2,
+          "won": 2,
+          "win_pct": 100.0
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 2,
+          "won": 2,
+          "win_pct": 100.0
+        },
+        "Sunrisers Hyderabad": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        }
+      }
+    },
+    "Maharashtra Cricket Association Stadium, Pune": {
+      "total_matches": 51,
+      "bat_first_wins": 29,
+      "chase_wins": 21,
+      "bat_first_pct": 56.9,
+      "chase_pct": 41.2,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 11,
+          "won": 7,
+          "win_pct": 63.6
+        },
+        "Deccan Chargers": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Delhi Capitals": {
+          "played": 7,
+          "won": 3,
+          "win_pct": 42.9
+        },
+        "Gujarat Lions": {
+          "played": 2,
+          "won": 1,
+          "win_pct": 50.0
+        },
+        "Gujarat Titans": {
+          "played": 3,
+          "won": 3,
+          "win_pct": 100.0
+        },
+        "Kolkata Knight Riders": {
+          "played": 9,
+          "won": 8,
+          "win_pct": 88.9
+        },
+        "Lucknow Super Giants": {
+          "played": 3,
+          "won": 2,
+          "win_pct": 66.7
+        },
+        "Mumbai Indians": {
+          "played": 8,
+          "won": 4,
+          "win_pct": 50.0
+        },
+        "Pune Warriors": {
+          "played": 16,
+          "won": 4,
+          "win_pct": 25.0
+        },
+        "Punjab Kings": {
+          "played": 9,
+          "won": 2,
+          "win_pct": 22.2
+        },
+        "Rajasthan Royals": {
+          "played": 7,
+          "won": 4,
+          "win_pct": 57.1
+        },
+        "Rising Pune Supergiant": {
+          "played": 11,
+          "won": 5,
+          "win_pct": 45.5
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 9,
+          "won": 6,
+          "win_pct": 66.7
+        },
+        "Sunrisers Hyderabad": {
+          "played": 6,
+          "won": 1,
+          "win_pct": 16.7
+        }
+      }
+    },
+    "Narendra Modi Stadium, Ahmedabad": {
+      "total_matches": 44,
+      "bat_first_wins": 21,
+      "chase_wins": 23,
+      "bat_first_pct": 47.7,
+      "chase_pct": 52.3,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 6,
+          "won": 2,
+          "win_pct": 33.3
+        },
+        "Deccan Chargers": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Delhi Capitals": {
+          "played": 8,
+          "won": 5,
+          "win_pct": 62.5
+        },
+        "Gujarat Titans": {
+          "played": 23,
+          "won": 13,
+          "win_pct": 56.5
+        },
+        "Kolkata Knight Riders": {
+          "played": 6,
+          "won": 3,
+          "win_pct": 50.0
+        },
+        "Lucknow Super Giants": {
+          "played": 2,
+          "won": 1,
+          "win_pct": 50.0
+        },
+        "Mumbai Indians": {
+          "played": 7,
+          "won": 1,
+          "win_pct": 14.3
+        },
+        "Punjab Kings": {
+          "played": 7,
+          "won": 4,
+          "win_pct": 57.1
+        },
+        "Rajasthan Royals": {
+          "played": 16,
+          "won": 10,
+          "win_pct": 62.5
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 7,
+          "won": 4,
+          "win_pct": 57.1
+        },
+        "Sunrisers Hyderabad": {
+          "played": 5,
+          "won": 1,
+          "win_pct": 20.0
+        }
+      }
+    },
+    "Nehru Stadium": {
+      "total_matches": 5,
+      "bat_first_wins": 1,
+      "chase_wins": 4,
+      "bat_first_pct": 20.0,
+      "chase_pct": 80.0,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Deccan Chargers": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Delhi Capitals": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Kochi Tuskers Kerala": {
+          "played": 5,
+          "won": 2,
+          "win_pct": 40.0
+        },
+        "Kolkata Knight Riders": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        }
+      }
+    },
+    "New Wanderers Stadium": {
+      "total_matches": 8,
+      "bat_first_wins": 3,
+      "chase_wins": 5,
+      "bat_first_pct": 37.5,
+      "chase_pct": 62.5,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 2,
+          "won": 1,
+          "win_pct": 50.0
+        },
+        "Deccan Chargers": {
+          "played": 3,
+          "won": 2,
+          "win_pct": 66.7
+        },
+        "Delhi Capitals": {
+          "played": 3,
+          "won": 1,
+          "win_pct": 33.3
+        },
+        "Kolkata Knight Riders": {
+          "played": 2,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Mumbai Indians": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Punjab Kings": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 4,
+          "won": 3,
+          "win_pct": 75.0
+        }
+      }
+    },
+    "Newlands": {
+      "total_matches": 6,
+      "bat_first_wins": 3,
+      "chase_wins": 3,
+      "bat_first_pct": 50.0,
+      "chase_pct": 50.0,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Deccan Chargers": {
+          "played": 2,
+          "won": 2,
+          "win_pct": 100.0
+        },
+        "Delhi Capitals": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Kolkata Knight Riders": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Mumbai Indians": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Punjab Kings": {
+          "played": 2,
+          "won": 1,
+          "win_pct": 50.0
+        },
+        "Rajasthan Royals": {
+          "played": 2,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 2,
+          "won": 1,
+          "win_pct": 50.0
+        }
+      }
+    },
+    "OUTsurance Oval": {
+      "total_matches": 2,
+      "bat_first_wins": 1,
+      "chase_wins": 1,
+      "bat_first_pct": 50.0,
+      "chase_pct": 50.0,
+      "team_records": {
+        "Delhi Capitals": {
+          "played": 2,
+          "won": 1,
+          "win_pct": 50.0
+        },
+        "Punjab Kings": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Rajasthan Royals": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        }
+      }
+    },
+    "Punjab Cricket Association IS Bindra Stadium": {
+      "total_matches": 10,
+      "bat_first_wins": 4,
+      "chase_wins": 5,
+      "bat_first_pct": 40.0,
+      "chase_pct": 50.0,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 2,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Delhi Capitals": {
+          "played": 2,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Kolkata Knight Riders": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Mumbai Indians": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Punjab Kings": {
+          "played": 10,
+          "won": 8,
+          "win_pct": 80.0
+        },
+        "Rajasthan Royals": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Sunrisers Hyderabad": {
+          "played": 2,
+          "won": 0,
+          "win_pct": 0.0
+        }
+      }
+    },
+    "Punjab Cricket Association IS Bindra Stadium, Mohali": {
+      "total_matches": 51,
+      "bat_first_wins": 22,
+      "chase_wins": 29,
+      "bat_first_pct": 43.1,
+      "chase_pct": 56.9,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 4,
+          "won": 3,
+          "win_pct": 75.0
+        },
+        "Deccan Chargers": {
+          "played": 2,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Delhi Capitals": {
+          "played": 5,
+          "won": 1,
+          "win_pct": 20.0
+        },
+        "Gujarat Lions": {
+          "played": 2,
+          "won": 2,
+          "win_pct": 100.0
+        },
+        "Gujarat Titans": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Kolkata Knight Riders": {
+          "played": 7,
+          "won": 3,
+          "win_pct": 42.9
+        },
+        "Lucknow Super Giants": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Mumbai Indians": {
+          "played": 8,
+          "won": 5,
+          "win_pct": 62.5
+        },
+        "Pune Warriors": {
+          "played": 3,
+          "won": 1,
+          "win_pct": 33.3
+        },
+        "Punjab Kings": {
+          "played": 51,
+          "won": 23,
+          "win_pct": 45.1
+        },
+        "Rajasthan Royals": {
+          "played": 6,
+          "won": 3,
+          "win_pct": 50.0
+        },
+        "Rising Pune Supergiant": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 7,
+          "won": 4,
+          "win_pct": 57.1
+        },
+        "Sunrisers Hyderabad": {
+          "played": 4,
+          "won": 4,
+          "win_pct": 100.0
+        }
+      }
+    },
+    "Rajiv Gandhi International Stadium, Hyderabad": {
+      "total_matches": 81,
+      "bat_first_wins": 34,
+      "chase_wins": 47,
+      "bat_first_pct": 42.0,
+      "chase_pct": 58.0,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 7,
+          "won": 3,
+          "win_pct": 42.9
+        },
+        "Deccan Chargers": {
+          "played": 18,
+          "won": 3,
+          "win_pct": 16.7
+        },
+        "Delhi Capitals": {
+          "played": 9,
+          "won": 6,
+          "win_pct": 66.7
+        },
+        "Gujarat Lions": {
+          "played": 2,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Gujarat Titans": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Kolkata Knight Riders": {
+          "played": 9,
+          "won": 6,
+          "win_pct": 66.7
+        },
+        "Lucknow Super Giants": {
+          "played": 3,
+          "won": 2,
+          "win_pct": 66.7
+        },
+        "Mumbai Indians": {
+          "played": 14,
+          "won": 9,
+          "win_pct": 64.3
+        },
+        "Pune Warriors": {
+          "played": 2,
+          "won": 1,
+          "win_pct": 50.0
+        },
+        "Punjab Kings": {
+          "played": 13,
+          "won": 4,
+          "win_pct": 30.8
+        },
+        "Rajasthan Royals": {
+          "played": 9,
+          "won": 3,
+          "win_pct": 33.3
+        },
+        "Rising Pune Supergiant": {
+          "played": 3,
+          "won": 2,
+          "win_pct": 66.7
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 11,
+          "won": 4,
+          "win_pct": 36.4
+        },
+        "Sunrisers Hyderabad": {
+          "played": 61,
+          "won": 37,
+          "win_pct": 60.7
+        }
+      }
+    },
+    "Saurashtra Cricket Association Stadium": {
+      "total_matches": 9,
+      "bat_first_wins": 3,
+      "chase_wins": 6,
+      "bat_first_pct": 33.3,
+      "chase_pct": 66.7,
+      "team_records": {
+        "Delhi Capitals": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Gujarat Lions": {
+          "played": 9,
+          "won": 3,
+          "win_pct": 33.3
+        },
+        "Kolkata Knight Riders": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Punjab Kings": {
+          "played": 2,
+          "won": 2,
+          "win_pct": 100.0
+        },
+        "Rising Pune Supergiant": {
+          "played": 2,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 2,
+          "won": 1,
+          "win_pct": 50.0
+        },
+        "Sunrisers Hyderabad": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        }
+      }
+    },
+    "Sawai Mansingh Stadium, Jaipur": {
+      "total_matches": 64,
+      "bat_first_wins": 28,
+      "chase_wins": 36,
+      "bat_first_pct": 43.8,
+      "chase_pct": 56.2,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 7,
+          "won": 3,
+          "win_pct": 42.9
+        },
+        "Deccan Chargers": {
+          "played": 2,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Delhi Capitals": {
+          "played": 8,
+          "won": 3,
+          "win_pct": 37.5
+        },
+        "Gujarat Titans": {
+          "played": 3,
+          "won": 2,
+          "win_pct": 66.7
+        },
+        "Kochi Tuskers Kerala": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Kolkata Knight Riders": {
+          "played": 6,
+          "won": 3,
+          "win_pct": 50.0
+        },
+        "Lucknow Super Giants": {
+          "played": 3,
+          "won": 2,
+          "win_pct": 66.7
+        },
+        "Mumbai Indians": {
+          "played": 10,
+          "won": 3,
+          "win_pct": 30.0
+        },
+        "Pune Warriors": {
+          "played": 3,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Punjab Kings": {
+          "played": 9,
+          "won": 3,
+          "win_pct": 33.3
+        },
+        "Rajasthan Royals": {
+          "played": 62,
+          "won": 38,
+          "win_pct": 61.3
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 10,
+          "won": 5,
+          "win_pct": 50.0
+        },
+        "Sunrisers Hyderabad": {
+          "played": 4,
+          "won": 2,
+          "win_pct": 50.0
+        }
+      }
+    },
+    "Shaheed Veer Narayan Singh International Stadium": {
+      "total_matches": 6,
+      "bat_first_wins": 2,
+      "chase_wins": 4,
+      "bat_first_pct": 33.3,
+      "chase_pct": 66.7,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Delhi Capitals": {
+          "played": 6,
+          "won": 4,
+          "win_pct": 66.7
+        },
+        "Kolkata Knight Riders": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Pune Warriors": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Sunrisers Hyderabad": {
+          "played": 2,
+          "won": 1,
+          "win_pct": 50.0
+        }
+      }
+    },
+    "Sharjah Cricket Stadium, Sharjah": {
+      "total_matches": 28,
+      "bat_first_wins": 7,
+      "chase_wins": 21,
+      "bat_first_pct": 25.0,
+      "chase_pct": 75.0,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 6,
+          "won": 3,
+          "win_pct": 50.0
+        },
+        "Delhi Capitals": {
+          "played": 8,
+          "won": 5,
+          "win_pct": 62.5
+        },
+        "Kolkata Knight Riders": {
+          "played": 8,
+          "won": 5,
+          "win_pct": 62.5
+        },
+        "Mumbai Indians": {
+          "played": 6,
+          "won": 3,
+          "win_pct": 50.0
+        },
+        "Punjab Kings": {
+          "played": 7,
+          "won": 5,
+          "win_pct": 71.4
+        },
+        "Rajasthan Royals": {
+          "played": 6,
+          "won": 2,
+          "win_pct": 33.3
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 8,
+          "won": 3,
+          "win_pct": 37.5
+        },
+        "Sunrisers Hyderabad": {
+          "played": 7,
+          "won": 2,
+          "win_pct": 28.6
+        }
+      }
+    },
+    "St George's Park": {
+      "total_matches": 7,
+      "bat_first_wins": 4,
+      "chase_wins": 3,
+      "bat_first_pct": 57.1,
+      "chase_pct": 42.9,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 2,
+          "won": 2,
+          "win_pct": 100.0
+        },
+        "Deccan Chargers": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Delhi Capitals": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Kolkata Knight Riders": {
+          "played": 2,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Mumbai Indians": {
+          "played": 3,
+          "won": 2,
+          "win_pct": 66.7
+        },
+        "Punjab Kings": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Rajasthan Royals": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 3,
+          "won": 0,
+          "win_pct": 0.0
+        }
+      }
+    },
+    "SuperSport Park": {
+      "total_matches": 12,
+      "bat_first_wins": 4,
+      "chase_wins": 8,
+      "bat_first_pct": 33.3,
+      "chase_pct": 66.7,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 3,
+          "won": 2,
+          "win_pct": 66.7
+        },
+        "Deccan Chargers": {
+          "played": 4,
+          "won": 2,
+          "win_pct": 50.0
+        },
+        "Delhi Capitals": {
+          "played": 4,
+          "won": 2,
+          "win_pct": 50.0
+        },
+        "Kolkata Knight Riders": {
+          "played": 2,
+          "won": 1,
+          "win_pct": 50.0
+        },
+        "Mumbai Indians": {
+          "played": 3,
+          "won": 1,
+          "win_pct": 33.3
+        },
+        "Punjab Kings": {
+          "played": 2,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Rajasthan Royals": {
+          "played": 3,
+          "won": 2,
+          "win_pct": 66.7
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 3,
+          "won": 2,
+          "win_pct": 66.7
+        }
+      }
+    },
+    "Vidarbha Cricket Association Stadium, Jamtha": {
+      "total_matches": 3,
+      "bat_first_wins": 2,
+      "chase_wins": 1,
+      "bat_first_pct": 66.7,
+      "chase_pct": 33.3,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        },
+        "Deccan Chargers": {
+          "played": 3,
+          "won": 2,
+          "win_pct": 66.7
+        },
+        "Rajasthan Royals": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 1,
+          "won": 0,
+          "win_pct": 0.0
+        }
+      }
+    },
+    "Wankhede Stadium, Mumbai": {
+      "total_matches": 124,
+      "bat_first_wins": 53,
+      "chase_wins": 71,
+      "bat_first_pct": 42.7,
+      "chase_pct": 57.3,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 26,
+          "won": 13,
+          "win_pct": 50.0
+        },
+        "Deccan Chargers": {
+          "played": 2,
+          "won": 1,
+          "win_pct": 50.0
+        },
+        "Delhi Capitals": {
+          "played": 19,
+          "won": 6,
+          "win_pct": 31.6
+        },
+        "Gujarat Lions": {
+          "played": 2,
+          "won": 1,
+          "win_pct": 50.0
+        },
+        "Gujarat Titans": {
+          "played": 6,
+          "won": 4,
+          "win_pct": 66.7
+        },
+        "Kochi Tuskers Kerala": {
+          "played": 1,
+          "won": 1,
+          "win_pct": 100.0
+        },
+        "Kolkata Knight Riders": {
+          "played": 18,
+          "won": 5,
+          "win_pct": 27.8
+        },
+        "Lucknow Super Giants": {
+          "played": 6,
+          "won": 3,
+          "win_pct": 50.0
+        },
+        "Mumbai Indians": {
+          "played": 91,
+          "won": 56,
+          "win_pct": 61.5
+        },
+        "Pune Warriors": {
+          "played": 3,
+          "won": 1,
+          "win_pct": 33.3
+        },
+        "Punjab Kings": {
+          "played": 19,
+          "won": 9,
+          "win_pct": 47.4
+        },
+        "Rajasthan Royals": {
+          "played": 20,
+          "won": 10,
+          "win_pct": 50.0
+        },
+        "Rising Pune Supergiant": {
+          "played": 3,
+          "won": 3,
+          "win_pct": 100.0
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 19,
+          "won": 9,
+          "win_pct": 47.4
+        },
+        "Sunrisers Hyderabad": {
+          "played": 13,
+          "won": 2,
+          "win_pct": 15.4
+        }
+      }
+    },
+    "Zayed Cricket Stadium, Abu Dhabi": {
+      "total_matches": 35,
+      "bat_first_wins": 15,
+      "chase_wins": 20,
+      "bat_first_pct": 42.9,
+      "chase_pct": 57.1,
+      "team_records": {
+        "Chennai Super Kings": {
+          "played": 8,
+          "won": 4,
+          "win_pct": 50.0
+        },
+        "Delhi Capitals": {
+          "played": 7,
+          "won": 3,
+          "win_pct": 42.9
+        },
+        "Kolkata Knight Riders": {
+          "played": 12,
+          "won": 7,
+          "win_pct": 58.3
+        },
+        "Mumbai Indians": {
+          "played": 12,
+          "won": 8,
+          "win_pct": 66.7
+        },
+        "Punjab Kings": {
+          "played": 7,
+          "won": 2,
+          "win_pct": 28.6
+        },
+        "Rajasthan Royals": {
+          "played": 9,
+          "won": 6,
+          "win_pct": 66.7
+        },
+        "Royal Challengers Bengaluru": {
+          "played": 8,
+          "won": 2,
+          "win_pct": 25.0
+        },
+        "Sunrisers Hyderabad": {
+          "played": 7,
+          "won": 3,
+          "win_pct": 42.9
+        }
+      }
+    }
+  },
+  "model_evaluation": [
+    {
+      "Model": "Level 0 Baseline (Majority Class)",
+      "Precision@1": 50.0,
+      "Accuracy (%)": 50.0,
+      "Improvement over L1 (%)": -1.71,
+      "Type": "Baseline"
+    },
+    {
+      "Model": "Level 1 Baseline (Team 1 History)",
+      "Precision@1": 50.87,
+      "Accuracy (%)": 50.87,
+      "Improvement over L1 (%)": 0.0,
+      "Type": "Baseline (Benchmark)"
+    },
+    {
+      "Model": "Logistic Regression",
+      "Precision@1": 51.3,
+      "Accuracy (%)": 51.3,
+      "Improvement over L1 (%)": 0.85,
+      "Type": "Supervised ML"
+    },
+    {
+      "Model": "Decision Tree",
+      "Precision@1": 47.39,
+      "Accuracy (%)": 47.39,
+      "Improvement over L1 (%)": -6.84,
+      "Type": "Supervised ML"
+    },
+    {
+      "Model": "Random Forest",
+      "Precision@1": 47.39,
+      "Accuracy (%)": 47.39,
+      "Improvement over L1 (%)": -6.84,
+      "Type": "Supervised ML"
+    }
+  ],
+  "feature_importances": {
+    "win_rate_diff": 0.6344506656594562,
+    "t1_win_rate": 0.5212451144773054,
+    "t2_win_rate": 0.11320555118215252,
+    "h2h_t1_win_rate": 0.024250277558303317,
+    "form_diff": 0.052676243364904535,
+    "t1_form_5": 0.35037572462873656,
+    "t2_form_5": 0.4030519679936444,
+    "venue_wr_diff": 0.00776662961458301,
+    "t1_venue_wr": 0.024475805510808805,
+    "t2_venue_wr": 0.016709175896225975,
+    "venue_chase_rate": 0.09253851785280916,
+    "toss_winner_is_team1": 0.06038042795969927,
+    "toss_decision_bat": 0.3443666608256149
+  },
+  "total_dataset_matches": 1146
+}
